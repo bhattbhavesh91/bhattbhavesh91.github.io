@@ -47,6 +47,10 @@ I have also reviewed multiple machine learning books by giving continuous feedba
 
 In order to give back to the community from which I learnt so much I started creating videos on YouTube & currently I have nearly **400 videos** with **6 Million views** & **110k+ subscribers**.
 
+## Brand & Ecosystem Collaborations
+
+As an AI educator and technical content creator, I also collaborate with cloud, AI hardware, and developer-tool teams—including work across the **Google** and **NVIDIA** ecosystems, **DataStax**, **Timescale**, **Neo4j**, and AI startups—on sponsored technical tutorials, GPU/AI hardware reviews, and developer workshops. See the [Collaborations & Media Kit]({{ '/collaborations/' | relative_url }}) page for audience metrics, formats, and representative work.
+
 To view my Machine Learning based YouTube channel &#10230; [Click here](https://youtube.com/BhaveshBhatt8791){:target="_blank"}   
 
 To view my Python based YouTube channel &#10230; [Click here](https://www.youtube.com/PythonTricks/){:target="_blank"}   

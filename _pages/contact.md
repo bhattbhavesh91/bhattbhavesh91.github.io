@@ -2,7 +2,7 @@
 permalink: /contact/
 title: "Contact"
 ---
-If you want to have a chat with me regarding work opportunities, paid collaborations, corporate training & product/GPU unboxing, feel free to write to me or connect with me.
+If you want to have a chat with me regarding work opportunities, paid collaborations, corporate training & product/GPU unboxing, feel free to write to me or connect with me. For audience metrics, past brand collaborations (including Google & NVIDIA ecosystem tutorials), and sponsorship formats, check out my [Collaborations & Media Kit]({{ '/collaborations/' | relative_url }}) page.
 
 **Email** : emailbhaveshbhatt [at] gmail [dot] com
 

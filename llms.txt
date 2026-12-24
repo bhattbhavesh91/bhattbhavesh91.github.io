@@ -14,6 +14,7 @@ Last generated: {{ site.time | date: "%Y-%m-%d" }}
 Key biographical, speaking, and contact pages.
 
 - [About]({{ site.url }}/about/): Role, background, community recognition, and speaking profile
+- [Collaborations & Media Kit]({{ site.url }}/collaborations/): Sponsored technical videos, AI hardware benchmarks, ecosystem work (Google, NVIDIA, AI dev tools), audience metrics, and booking
 - [Talks]({{ site.url }}/talks/): Conference talks and technical sessions
 - [ML Videos]({{ site.url }}/mlvideos/): Curated machine learning video tutorials
 - [Certifications]({{ site.url }}/certifications/): Cloud and data engineering credentials

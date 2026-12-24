@@ -24,7 +24,7 @@
       "url": {{ base_url | append: "/" | jsonify }},
       "image": {{ "/assets/images/bhavesh.jpeg" | absolute_url | jsonify }},
       "jobTitle": "Lead AI Engineer",
-      "description": "Lead AI Engineer, Google Developer Expert in Machine Learning, GitHub Star, and AI/ML educator.",
+      "description": "Lead AI Engineer, Google Developer Expert in Machine Learning, GitHub Star, and AI/ML technical content creator partnering with cloud, AI, and hardware teams.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Bengaluru",
@@ -34,6 +34,14 @@
         "@type": "CollegeOrUniversity",
         "name": "Birla Institute of Technology and Science, Pilani"
       },
+      "award": [
+        "Google Developer Expert in Machine Learning",
+        "GitHub Star",
+        "40 Under 40 Data Scientist (Analytics India Magazine)",
+        "Neo4j Ninja & GraphSummit Community Excellence Award",
+        "AV Luminary Top 10 AI Community Contributor",
+        "Google Community Summit Digital Trendsetter (2025)"
+      ],
       "knowsAbout": [
         "Generative AI",
         "Large Language Models",
@@ -42,7 +50,11 @@
         "Machine Learning",
         "Deep Learning",
         "Computer Vision",
-        "Python"
+        "Python",
+        "Technical Content Creation",
+        "AI Developer Advocacy",
+        "AI Hardware Benchmarking",
+        "Sponsored Technical Tutorials"
       ],
       "sameAs": [
         "https://github.com/bhattbhavesh91",
@@ -66,7 +78,55 @@
       "publisher": {
         "@id": {{ person_id | jsonify }}
       }
-    }{% if page.collection == 'posts' %},
+    }{% if page.url == '/collaborations/' %},
+    {
+      "@type": "Service",
+      "@id": {{ base_url | append: "/collaborations/#service" | jsonify }},
+      "name": "AI Technical Video Collaborations, Hardware Reviews & Developer Tutorials",
+      "serviceType": "Sponsored AI Technical Videos, Hardware Benchmarks, and Developer Tutorials",
+      "url": {{ base_url | append: "/collaborations/" | jsonify }},
+      "provider": {
+        "@id": {{ person_id | jsonify }}
+      },
+      "areaServed": [
+        "IN",
+        "Global"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AI Creator Collaboration Formats",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sponsored Technical Deep-Dive Video & Companion Blog Post"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Hardware & GPU Unboxing, Setup, and Benchmarking"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Developer SDK, API & Platform Launch Walkthrough"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Conference Talks, Keynotes & Technical Workshops"
+            }
+          }
+        ]
+      }
+    }{% endif %}{% if page.collection == 'posts' %},
     {
       "@type": "TechArticle",
       "@id": {{ page_abs_url | append: "#article" | jsonify }},
