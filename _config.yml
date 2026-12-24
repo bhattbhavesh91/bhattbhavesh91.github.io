@@ -14,10 +14,10 @@ locale                   : "en"
 title                    : "Bhavesh Bhatt"
 title_separator          : "-"
 name                     : "Bhavesh Bhatt"
-description              : "My Personal Blog"
-url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : # the subpath of your site, e.g. "/blog"
-repository               : # andhint/andhint.github.io"
+description              : "Technical AI, Machine Learning, Generative AI, LLMs, and Python blog by Bhavesh Bhatt — Lead AI Engineer & Google Developer Expert in ML."
+url                      : "https://bhattbhavesh91.github.io"
+baseurl                  : ""
+repository               : "bhattbhavesh91/bhattbhavesh91.github.io"
 teaser                   : #"/images/USA_Bhavesh.jpg"
 # breadcrumbs            : false # true, false (default)
 words_per_minute         : 200
@@ -59,7 +59,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               :
+  username               : "_bhaveshbhatt"
 facebook:
   username               :
   app_id                 :
@@ -68,9 +68,17 @@ og_image                 : # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : "Person"
+  name                   : "Bhavesh Bhatt"
+  links:
+    - "https://github.com/bhattbhavesh91"
+    - "https://www.youtube.com/BhaveshBhatt8791"
+    - "https://www.youtube.com/@bhattbhavesh91"
+    - "https://www.linkedin.com/in/bhattbhavesh91/"
+    - "https://twitter.com/_bhaveshbhatt"
+    - "https://developers.google.com/community/experts/directory/profile/profile-bhavesh-bhatt"
+    - "https://stars.github.com/profiles/bhattbhavesh91/"
+    - "https://medium.com/@bhattbhavesh91"
 
 # Analytics
 analytics:
@@ -82,7 +90,7 @@ analytics:
 author:
   name             : "Bhavesh Bhatt"
   avatar           : "/assets/images/bhavesh.jpeg"
-  bio              : "GitHub Star ⭐ | Google Develeoper Expert in ML | 40 under 40 Data Scientist"
+  bio              : "GitHub Star ⭐ | Google Developer Expert in ML | 40 under 40 Data Scientist"
 #   bio              : "40 under 40 Data Scientist, GDE in ML, Youtuber"
   #bio              : "40 under 40 Data Scientist, Google Developer Expert in ML, YouTube Content Creator"
   #bio              : "40 under 40 Data Scientist, Google Developer Expert in ML, Educator, Trainer, YouTube Content Creator"
@@ -90,7 +98,7 @@ author:
   #bio             : "Data Scientist, Google Develeoper Expert in ML, YouTube Creator"
   #bio             : "Data Scientist, Educator, Trainer, YouTube Creator"
   #location         : "Mumbai, India"
-  location         : 
+  location         : "Bengaluru, India"
   target-blank     : "ext-link"
   email            : "emailbhaveshbhatt@gmail.com"
   youtube          : "https://www.youtube.com/BhaveshBhatt8791"
@@ -129,6 +137,8 @@ google_analytics: UA—148830073-1
 include:
   - .htaccess
   - _pages
+  - .well-known
+  - llms.txt
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -152,6 +162,8 @@ exclude:
   - package.json
   - Rakefile
   - README
+  - README.md
+  - AGENTS.md
   - tmp
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
@@ -201,17 +213,12 @@ paginate_path: /page:num/
 timezone: # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 plugins:
-  - jekyll-target-blank
-
-# Plugins
-gems:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
   - jemoji
   - jekyll-seo-tag
-  - jekyll-target-blank
 
 # mimic GitHub Pages with --safe
 whitelist:
@@ -220,6 +227,7 @@ whitelist:
   - jekyll-gist
   - jekyll-feed
   - jemoji
+  - jekyll-seo-tag
 
 
 # Archives

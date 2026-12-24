@@ -1,0 +1,35 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }}
+
+> Technical AI, Machine Learning, Generative AI, and Python blog by Bhavesh Bhatt — Lead AI Engineer in Bengaluru, Google Developer Expert in ML, and GitHub Star covering LLMs, RAG, agentic systems, local inference, data science, and Python.
+
+Base URL: {{ site.url }}/
+Last generated: {{ site.time | date: "%Y-%m-%d" }}
+
+## Profile & Core Pages
+Key biographical, speaking, and contact pages.
+
+- [About]({{ site.url }}/about/): Role, background, community recognition, and speaking profile
+- [Talks]({{ site.url }}/talks/): Conference talks and technical sessions
+- [ML Videos]({{ site.url }}/mlvideos/): Curated machine learning video tutorials
+- [Certifications]({{ site.url }}/certifications/): Cloud and data engineering credentials
+- [Contact]({{ site.url }}/contact/): Contact details and collaboration inquiries
+- [GitHub Profile](https://github.com/bhattbhavesh91): Open-source demos, notebooks, and AI projects
+- [YouTube Channel (ML & GenAI)](https://www.youtube.com/BhaveshBhatt8791): Video tutorials accompanying blog posts
+- [YouTube Channel (Python)](https://www.youtube.com/PythonTricks/): Python tips and programming tutorials
+
+## Feeds & Discovery
+Machine-readable indexes for crawlers and feed readers.
+
+- [Sitemap]({{ site.url }}/sitemap.xml): XML sitemap of all published pages and posts
+- [Atom Feed]({{ site.url }}/feed.xml): Full-text Atom feed of blog posts
+
+## Technical Blog Posts (Raw Markdown)
+Direct Markdown sources for coding agents and LLM ingestion.
+
+{% for post in site.posts %}
+- [{{ post.title | replace: '[', '(' | replace: ']', ')' }}](https://raw.githubusercontent.com/bhattbhavesh91/bhattbhavesh91.github.io/master/{{ post.path | replace: ' ', '%20' }}): {% if post.description %}{{ post.description | strip_html | strip_newlines | strip | truncate: 180 }}{% elsif post.excerpt %}{{ post.excerpt | strip_html | strip_newlines | strip | truncate: 180 }}{% else %}Published {{ post.date | date: "%Y-%m-%d" }}{% endif %}{%- endfor %}

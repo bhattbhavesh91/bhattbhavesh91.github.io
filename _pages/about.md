@@ -10,7 +10,7 @@ classes: wide
 <!---I am a Data Scientist based out of Mumbai, India. Currently working at Cuddle.ai where I focus on building time series anomaly detection algorithms. My primary interests include Computer Vision, Machine Learning, Deep Learning.
 -->
 
-I am a Lead Data Scientist based out of Mumbai, India. My primary interests include Generative AI, LLMs, Computer Vision, Machine Learning, Deep Learning. I have designed & deployed multiple GenAI, machine learning & deep learning models that have had a significant business impact.
+I am a Lead AI Engineer based out of Bengaluru, India. My primary interests include Generative AI, LLMs, RAG, agentic systems, local inference, Computer Vision, Machine Learning, and Deep Learning. I have designed & deployed multiple GenAI, machine learning & deep learning models that have had a significant business impact.
 
 I am a **Google Developer Expert (GDE)** in Machine Learning since October 2019. You can check my GDE profile [here](https://developers.google.com/community/experts/directory/profile/profile-bhavesh-bhatt){:target="_blank"}.
 
@@ -30,7 +30,7 @@ The experience of developing a product that secured the esteemed **Best AI/ML Pr
 
 Attending the inaugural **Indian National Creators Award** in March 2024 was undeniably a remarkable privilege.
 
-Out of over **60,000+** applicants from more than 100 countries, I was honored to be one of the 10 selected to compete in the inaugral **Global Prompt Engineering Championship** in the literature category in Dubai.
+Out of over **60,000+** applicants from more than 100 countries, I was honored to be one of the 10 selected to compete in the inaugural **Global Prompt Engineering Championship** in the literature category in Dubai.
 
 Thrilled & humbled to be recognized as one of the **Top 10 AI Community Contributors** at the **AV Luminary Awards**, presented by Analytics Vidhya at DataHack Summit 2024.
 
@@ -39,13 +39,13 @@ In February 2025, I was honored with the prestigious **Digital Trendsetter** awa
 <!--- I have participated in multiple hackathons. Additionally, I have secured **Top 1%** rank (82) with over 8600+ submissions for the Food Demand Forecasting Hackathon - A Machine Learning Hackathon Dataset released by an American professional services firm, Genpact.  Link to the [**Challenge**](https://datahack.analyticsvidhya.com/contest/genpact-machine-learning-hackathon-1/){:target="_blank"} & [**Rank**](/assets/images/av_rank_img.jpg){:target="_blank"}
 -->
 
-I did my postgraduate degree in Embedded Systems at at **Birla Institute of Technology and Science, Pilani** in 2016.
+I did my postgraduate degree in Embedded Systems at **Birla Institute of Technology and Science, Pilani** in 2016.
 
 I have worked with multiple EdTech startups like [Great Learning](https://www.greatlearning.in/){:target="_blank"}, [GreyAtom](https://greyatom.com/){:target="_blank"} and [upGrad](https://www.upgrad.com/){:target="_blank"} in delivering sessions & developing their machine learning course curriculum. I have also closely worked with Data Science aspirants to help them transition into a Data Science Career. 
 
 I have also reviewed multiple machine learning books by giving continuous feedback to the author on each topic to make the book more intuitive & interesting for students. 
 
-In order to give back to the community from which I learnt so much I started creating videos on YouTube & currently I have close to **370 videos** with **6 Million views** & **110k+ subscribers**.
+In order to give back to the community from which I learnt so much I started creating videos on YouTube & currently I have nearly **400 videos** with **6 Million views** & **110k+ subscribers**.
 
 To view my Machine Learning based YouTube channel &#10230; [Click here](https://youtube.com/BhaveshBhatt8791){:target="_blank"}   
 

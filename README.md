@@ -1,3 +1,7 @@
-# Website Page
+# Bhavesh Bhatt's Blog (`bhattbhavesh91.github.io`)
 
-This is a repository for my blog page I am hosting on GitHub. It's implemented on top of [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+Personal technical blog covering Generative AI, LLMs, Machine Learning, Deep Learning, Data Science, and Python, built with Jekyll and Minimal Mistakes and hosted on GitHub Pages.
+
+- **Live site:** https://bhattbhavesh91.github.io/
+- **Machine-readable indexes:** `/llms.txt`, `/sitemap.xml`, `/feed.xml`, `/robots.txt`
+- **Agent instructions:** See [AGENTS.md](AGENTS.md)

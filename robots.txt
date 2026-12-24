@@ -1,0 +1,40 @@
+# Allow all standard and AI search/citation crawlers for maximum visibility
+User-agent: *
+Allow: /
+
+# Search & AI citation crawlers (explicitly allowed)
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Meta-WebIndexer
+Allow: /
+User-agent: DuckAssistBot
+Allow: /
+User-agent: Applebot
+Allow: /
+
+# Optional: Uncomment below ONLY if you want to opt out of model training crawlers
+# (Blocking Google-Extended does not opt out of Google Search or AI Overviews.)
+# User-agent: GPTBot
+# Disallow: /
+# User-agent: ClaudeBot
+# Disallow: /
+# User-agent: Google-Extended
+# Disallow: /
+# User-agent: CCBot
+# Disallow: /
+
+Sitemap: https://bhattbhavesh91.github.io/sitemap.xml

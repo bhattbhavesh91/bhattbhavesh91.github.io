@@ -1,23 +1,54 @@
 ---
 title: "Estimating Non-linear Correlation using Chatterjee's Correlation Coefficient"
 date: 2022-01-04 22:00:00
+last_modified_at: 2026-12-24
 categories: [correlation]
-tags: [correlation]
-description: In this tutorial, I discuss about Chatterjee's Correlation Coefficient.
+tags: [correlation, chatterjee correlation, non-linear correlation, statistics, python]
+description: Learn how Chatterjee's Correlation Coefficient (xi) detects non-linear and non-monotonic functional relationships between two variables where Pearson and Spearman fail.
+---
+
+**TL;DR:** **Chatterjee's Correlation Coefficient** (`ξₙ`), introduced by Stanford statistician **Sourav Chatterjee** (*"A New Coefficient of Correlation"*, 2019; *Journal of the American Statistical Association*, 2021), is a fast, nonparametric rank-based metric that detects **general non-linear and non-monotonic functional relationships** between two variables, returning values in `[0, 1]` without distributional assumptions.
 
 ---
 
-Chatterjee's Correlation Coefficient, also known as CCC, is a statistical measure used to evaluate the linear relationship between two variables. It was first introduced by S. Chatterjee in 1977 and is an alternative to the commonly used Pearson Correlation Coefficient (PCC).
+## Why Traditional Correlation Metrics Fall Short
 
-One of the main advantages of Chatterjee's Correlation Coefficient over Pearson Correlation Coefficient is its ability to handle data with outliers and skewness. Unlike Pearson Correlation Coefficient, which assumes that the data is normally distributed, Chatterjee's Correlation Coefficient can be used on any type of data distribution. This makes it a more robust measure of correlation and a better choice for data sets that do not meet the assumptions of normality.
+Standard correlation coefficients only capture restricted types of dependence:
 
-To calculate Chatterjee's Correlation Coefficient, we first need to calculate the sample means of both variables, as well as the sample standard deviations. Next, we calculate the product of the standard deviations, which is then divided by the sum of the squares of the standard deviations. Finally, we multiply this value by the sample correlation coefficient.
+* **Pearson Correlation Coefficient (`r`):** Measures only **linear** relationships and is sensitive to outliers.
+* **Spearman's `ρ` and Kendall's `τ`:** Measure **monotonic** relationships (always increasing or always decreasing).
 
-The resulting value ranges from -1 to 1, with -1 indicating a perfect negative correlation, 1 indicating a perfect positive correlation, and 0 indicating no correlation.
+When two variables share a strong non-monotonic functional pattern—such as `Y = X²`, `Y = sin(X)`, or a circular/oscillatory relationship—Pearson, Spearman, and Kendall often return values close to `0`, falsely suggesting independence.
 
-One limitation of Chatterjee's Correlation Coefficient is that it does not account for non-linear relationships between variables. In cases where the relationship between variables is not linear, other measures such as the Spearman Correlation Coefficient or Kendall's Tau should be used.
+## How Chatterjee's Correlation Coefficient Works
 
-In conclusion, Chatterjee's Correlation Coefficient is a useful statistical measure for evaluating the linear relationship between two variables. It is particularly useful when dealing with data sets that have outliers and skewness, and can be used as an alternative to the commonly used Pearson Correlation Coefficient. However, it is important to keep in mind that it does not account for non-linear relationships and other measures may be more appropriate in those cases.
+Given `n` paired observations `(Xᵢ, Yᵢ)`:
+
+1. **Sort by `X`:** Order the pairs in ascending order of `X` so that `X₍₁₎ ≤ X₍₂₎ ≤ ... ≤ X₍ₙ₎`, yielding the re-ordered response values `Y₍₁₎, Y₍₂₎, ..., Y₍ₙ₎`.
+2. **Rank `Y`:** Compute the rank `rᵢ` of each `Y₍ᵢ₎` among all `Y` values.
+3. **Measure adjacent rank jumps:** When there are no ties, the sample coefficient is defined as:
+
+```text
+ξₙ(X, Y) = 1 - (3 * Σ |rᵢ₊₁ - rᵢ|) / (n² - 1)   (summed for i = 1 to n - 1)
+```
+
+If `Y` is a deterministic function of `X`, sorting by `X` causes consecutive `Y₍ᵢ₎` ranks to vary smoothly, keeping `Σ |rᵢ₊₁ - rᵢ|` small and driving `ξₙ(X, Y)` toward `1`. If `X` and `Y` are independent, consecutive ranks jump erratically and `ξₙ(X, Y)` stays near `0`.
+
+## Key Properties & Comparison
+
+| Property | Pearson (`r`) | Spearman (`ρ`) | Chatterjee (`ξₙ`) |
+| :--- | :--- | :--- | :--- |
+| **Relationship detected** | Linear | Monotonic | Any functional (linear, non-linear, non-monotonic) |
+| **Range** | `[-1, 1]` | `[-1, 1]` | `[0, 1]` (asymptotically) |
+| **Symmetry** | Symmetric | Symmetric | **Asymmetric** (`ξₙ(X, Y) ≠ ξₙ(Y, X)`) |
+| **Distributional assumptions** | Linearity / bivariate normality for inference | Nonparametric | Nonparametric |
+| **Complexity** | `O(n)` | `O(n log n)` | `O(n log n)` |
+
+## Limitations to Keep in Mind
+
+* **Asymmetry is intentional:** `ξₙ(X, Y)` measures how well `Y` can be expressed as a measurable function of `X`, not the reverse.
+* **No sign of direction:** Because `ξₙ ∈ [0, 1]`, it tells you the strength of functional dependence, not whether a trend is positive or negative.
+* **Sample size sensitivity:** Under heavy noise, larger sample sizes may be needed compared to parametric tests designed specifically for linear trends.
 
 In this video, I'll show you how you can estimate Non-linear Correlation using Chatterjee's Correlation Coefficient.
 

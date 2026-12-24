@@ -1,5 +1,98 @@
 <!-- start custom head snippets -->
 
-<!-- insert favicons. use http://realfavicongenerator.net/ -->
+<!-- AI/LLM discoverability (llms.txt v2/v2.1 spec) -->
+<link rel="describedby" href="{{ '/llms.txt' | absolute_url }}" type="text/markdown" />
+{% if page.collection == 'posts' %}
+<link rel="alternate" type="text/markdown" href="https://raw.githubusercontent.com/bhattbhavesh91/bhattbhavesh91.github.io/master/{{ page.path | replace: ' ', '%20' }}" />
+{% endif %}
+
+<!-- Structured Data (Schema.org JSON-LD) -->
+{% assign base_url = site.url | default: "https://bhattbhavesh91.github.io" %}
+{% assign person_id = base_url | append: "/#person" %}
+{% assign website_id = base_url | append: "/#website" %}
+{% assign page_abs_url = page.url | replace: "index.html", "" | prepend: base_url %}
+{% assign modified_date = page.last_modified_at | default: page.modified | default: page.date %}
+{% assign meta_desc = page.description | default: page.excerpt | default: site.description | markdownify | strip_html | strip_newlines | strip %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": "Bhavesh Bhatt",
+      "url": {{ base_url | append: "/" | jsonify }},
+      "image": {{ "/assets/images/bhavesh.jpeg" | absolute_url | jsonify }},
+      "jobTitle": "Lead AI Engineer",
+      "description": "Lead AI Engineer, Google Developer Expert in Machine Learning, GitHub Star, and AI/ML educator.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bengaluru",
+        "addressCountry": "IN"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Birla Institute of Technology and Science, Pilani"
+      },
+      "knowsAbout": [
+        "Generative AI",
+        "Large Language Models",
+        "Retrieval-Augmented Generation",
+        "Agentic AI",
+        "Machine Learning",
+        "Deep Learning",
+        "Computer Vision",
+        "Python"
+      ],
+      "sameAs": [
+        "https://github.com/bhattbhavesh91",
+        "https://www.youtube.com/BhaveshBhatt8791",
+        "https://www.youtube.com/@bhattbhavesh91",
+        "https://www.youtube.com/PythonTricks/",
+        "https://www.linkedin.com/in/bhattbhavesh91/",
+        "https://twitter.com/_bhaveshbhatt",
+        "https://developers.google.com/community/experts/directory/profile/profile-bhavesh-bhatt",
+        "https://stars.github.com/profiles/bhattbhavesh91/",
+        "https://medium.com/@bhattbhavesh91"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ website_id | jsonify }},
+      "url": {{ base_url | append: "/" | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "inLanguage": "en",
+      "publisher": {
+        "@id": {{ person_id | jsonify }}
+      }
+    }{% if page.collection == 'posts' %},
+    {
+      "@type": "TechArticle",
+      "@id": {{ page_abs_url | append: "#article" | jsonify }},
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": {{ page_abs_url | jsonify }}
+      },
+      "headline": {{ page.title | markdownify | strip_html | strip_newlines | strip | jsonify }},
+      "description": {{ meta_desc | jsonify }},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+      "dateModified": {{ modified_date | date_to_xmlschema | jsonify }},
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": {{ website_id | jsonify }}
+      },
+      "author": {
+        "@id": {{ person_id | jsonify }}
+      },
+      "publisher": {
+        "@id": {{ person_id | jsonify }}
+      }{% if page.categories and page.categories.size > 0 %},
+      "articleSection": {{ page.categories | jsonify }}{% endif %}{% if page.tags and page.tags.size > 0 %},
+      "keywords": {{ page.tags | join: ", " | jsonify }}{% endif %}
+    }{% endif %}
+  ]
+}
+</script>
 
 <!-- end custom head snippets -->
