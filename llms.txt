@@ -18,6 +18,8 @@ Key biographical, speaking, and contact pages.
 - [Talks]({{ site.url }}/talks/): Conference talks and technical sessions
 - [ML Videos]({{ site.url }}/mlvideos/): Curated machine learning video tutorials
 - [Certifications]({{ site.url }}/certifications/): Cloud and data engineering credentials
+- [Posts by Category]({{ site.url }}/categories/): Topic index of all blog posts grouped by category
+- [Posts by Tag]({{ site.url }}/tags/): Topic index of all blog posts grouped by tag
 - [Contact]({{ site.url }}/contact/): Contact details and collaboration inquiries
 - [GitHub Profile](https://github.com/bhattbhavesh91): Open-source demos, notebooks, and AI projects
 - [YouTube Channel (ML & GenAI)](https://www.youtube.com/BhaveshBhatt8791): Video tutorials accompanying blog posts
