@@ -1,6 +1,7 @@
 ---
 permalink: /talks/
 title: "Talks"
+description: "Selected conference talks, technical sessions, workshops, and community mentoring highlights by Bhavesh Bhatt—including Google I/O, DevFest, and Build for Digital India."
 ---
 
 ### Document Classification using Deep Learning
@@ -32,6 +33,18 @@ title: "Talks"
 &nbsp;  
 ![DevFest 21](/assets/images/dev_fest_poster.jpeg)
 &nbsp; 
+
+### Mentoring at Build for Digital India (24th Jan 2020)
+
+It was an enriching experience mentoring some interesting projects as part of the [Build for Digital India](https://events.withgoogle.com/buildfordigitalindia/){:target="_blank"} program by Google &amp; Ministry of Electronics &amp; Information Technology to offer engineering students a platform to develop market-ready, technology-based solutions that address key social problems.
+
+I was responsible for the following during this mentorship:
+- Provide the teams with constructive feedback to improve their pitch.
+- Discuss technical challenges and provide solution approaches.
+
+&nbsp;  
+![Google Developer Experts](/assets/images/24th_Jan_Build_for_Digital_India.jpg)  
+&nbsp;  
 
 **If you like my work, you can support me by buying me a coffee by clicking the link below**
 
