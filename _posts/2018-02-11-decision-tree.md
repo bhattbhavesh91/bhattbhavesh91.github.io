@@ -3,7 +3,7 @@ title:  "Simplest example of Decision Tree"
 date:   2018-02-11 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "How does a Decision Tree Work? A Decision Tree recursively splits training data into subsets based on the value of a single attribute."
 ---
 
 How does a Decision Tree Work?

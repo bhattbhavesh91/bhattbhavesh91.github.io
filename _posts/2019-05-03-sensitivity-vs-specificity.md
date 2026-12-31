@@ -3,7 +3,7 @@ title:  "ML Metrics: Sensitivity vs. Specificity"
 date:   2019-05-03 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "In this video we talk about Sensitivity and Specificity - two key concepts for evaluating Machine Learning methods. These make it easier to choose which method is best for your data."
 ---
 
 In this video we talk about Sensitivity and Specificity - two key concepts for evaluating Machine Learning methods. These make it easier to choose which method is best for your data. Rather than using complex terms, this is the example that helps you understand these terms in the simplest possible manner.

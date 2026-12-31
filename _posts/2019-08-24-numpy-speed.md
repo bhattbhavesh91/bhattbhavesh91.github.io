@@ -3,7 +3,7 @@ title:  "How NumPy Arrays are faster than Python List?"
 date:   2019-08-24 17:00:00
 categories: []
 tags: []
-
+description: "Numpy is the core library for scientific computing in Python. A NumPy array is a grid of values, all of the same type, and is indexed by a tuple of non-negative integers."
 ---
 
 Numpy is the core library for scientific computing in Python. A NumPy array is a grid of values, all of the same type, and is indexed by a tuple of non-negative integers. The Python core library provided Lists. A list is the Python equivalent of an array, but is resizeable and can contain elements of different types.

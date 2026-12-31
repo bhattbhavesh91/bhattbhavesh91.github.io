@@ -8,7 +8,7 @@ description: "Selected conference talks, technical sessions, workshops, and comm
 <p> <a href="https://www.youtube.com/watch?v=OmdtaLYDPpM">Click here to view the video</a>.</p>
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/OmdtaLYDPpM" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <iframe loading="lazy" src="https://www.youtube.com/embed/OmdtaLYDPpM" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
 </div>
 
 
@@ -16,7 +16,7 @@ description: "Selected conference talks, technical sessions, workshops, and comm
 <p> <a href="https://www.youtube.com/watch?v=B1wANIJjneM">Click here to view the video</a>.</p>
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/B1wANIJjneM" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <iframe loading="lazy" src="https://www.youtube.com/embed/B1wANIJjneM" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
 </div>
 
 ### Boosting in Layman Terms (29th Feb 2020)
@@ -59,5 +59,3 @@ I was responsible for the following during this mentorship:
 <a href="https://medium.com/@bhattbhavesh91" target="_blank"><img class="ai-subscribed-social-icon" src="/assets/images/medium.png" width="30" height="30"></a>
 <a href="https://linktr.ee/bhattbhavesh91" target="_blank"><img class="ai-subscribed-social-icon" src="/assets/images/linktree.png" width="30" height="30"></a>
 <a href="https://about.me/bhattbhavesh91/" target="_blank"><img class="ai-subscribed-social-icon" src="/assets/images/aboutdotme1.png" width="30" height="30"></a>
-
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fbhattbhavesh91.github.io%2Fabout%2F&count_bg=%23433DC8&title_bg=%23555555&icon=&icon_color=%23FFFFFF&title=Website+Visits&edge_flat=true)](https://hits.seeyoufarm.com)

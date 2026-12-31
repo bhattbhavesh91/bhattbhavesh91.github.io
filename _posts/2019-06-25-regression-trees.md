@@ -3,7 +3,7 @@ title:  "Regression Trees, Simply Explained"
 date:   2019-06-25 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "Decision Tree Regression uses Mean Squared Error instead of Gini Index or Entropy to find the best possible split."
 ---
 
 Decision Tree Regression uses Mean Squared Error instead of Gini Index or Entropy to find the best possible split. In this video, I explain how you can perform Regression using Decision Trees using Python.

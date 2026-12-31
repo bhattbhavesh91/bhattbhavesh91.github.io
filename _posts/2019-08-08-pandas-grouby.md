@@ -3,7 +3,7 @@ title:  "Pandas GroupBy Simplest Example using Python"
 date:   2019-08-08 17:00:00
 categories: [python]
 tags: [python]
-
+description: "Pandas dataframe.groupby() function is used to split the data into groups based on some criteria. pandas objects can be split on any of their axes."
 ---
 
 Pandas dataframe.groupby() function is used to split the data into groups based on some criteria. pandas objects can be split on any of their axes. The abstract definition of grouping is to provide a mapping of labels to group names

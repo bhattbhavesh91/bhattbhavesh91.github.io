@@ -3,7 +3,7 @@ title:  "Decision Tree Splits for Continuous Variables"
 date:   2019-06-19 17:00:00
 categories: []
 tags: []
-
+description: "How does a Decision Tree Split on continuous variables? A Decision Tree recursively splits training data into subsets based on the value of a single attribute."
 ---
 
 How does a Decision Tree Split on continuous variables?

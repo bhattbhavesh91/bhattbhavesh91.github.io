@@ -3,7 +3,7 @@ title:  "Out-of-bag (OOB) error derivation for Random Forests"
 date:   2019-04-24 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "The RandomForestClassifier is trained using bootstrap aggregation, where each new tree is fit from a bootstrap sample of the training observations ."
 ---
 
 The RandomForestClassifier is trained using bootstrap aggregation, where each new tree is fit from a bootstrap sample of the training observations . The out-of-bag (OOB) error is the average error for each  calculated using predictions from the trees that do not contain  in their respective bootstrap sample. This allows the RandomForestClassifier to be fit and validated whilst being trained.

@@ -3,7 +3,7 @@ title:  "Polynomial Linear Regression Tutorial"
 date:   2019-03-10 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "In this tutorial, we will walk a simple example to demonstrate the power of polynomial linear regression."
 ---
 
 In this tutorial, we will walk a simple example to demonstrate the power of polynomial linear regression. We will also see what is the difference between normal linear regression and polynomial linear regression.

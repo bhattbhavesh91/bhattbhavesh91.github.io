@@ -3,7 +3,7 @@ title:  "Bias-Variance Tradeoff"
 date:   2018-06-19 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "In this video, I'll show you the meaning of Bias-Variance Trade off."
 ---
 
 In this video, I'll show you the meaning of Bias-Variance Trade off.

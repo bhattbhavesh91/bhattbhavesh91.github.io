@@ -3,7 +3,7 @@ title:  "Feature Selection using SelectKBest & Recursive Feature Elimination"
 date:   2019-04-02 17:00:00
 categories: [feature-selection]
 tags: [feature-selection]
-
+description: "Feature Selection is one of the core concepts in machine learning which hugely impacts the performance of your model."
 ---
 
 Feature Selection is one of the core concepts in machine learning which hugely impacts the performance of your model. The data features that you use to train your machine learning models have a huge influence on the performance you can achieve.

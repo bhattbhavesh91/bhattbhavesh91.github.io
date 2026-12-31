@@ -3,7 +3,7 @@ title:  "Visualize a Decision Tree from a Random Forest"
 date:   2019-10-05 17:00:00
 categories: [decision-tree]
 tags: [decision-tree]
-
+description: "In this video we will visualize the multiple decision trees created inside a random forest classifier so that the random forest classifier isn't a black box algorithm."
 ---
 
 In this video we will visualize the multiple decision trees created inside a random forest classifier so that the random forest classifier isn't a black box algorithm.

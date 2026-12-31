@@ -3,7 +3,7 @@ title:  "What does P-Value mean in Regression?"
 date:   2018-04-03 17:00:00
 categories: [machine-learning] 
 tags: [machine-learning]
-
+description: "In this video, I explain the importance of P-Value in Linear Regression coefficients."
 ---
 
 In this video, I explain the importance of P-Value in Linear Regression coefficients.

@@ -3,7 +3,7 @@ title:  "Get started with Google Colaboratory (CNN in Tensorflow)"
 date:   2018-03-27 17:00:00
 categories: [deep-learning]
 tags: [deep-learning]
-
+description: "Google Colab is a free cloud service and now it supports free GPU! You can now improve your Python programming language coding skills."
 ---
 
 Google Colab is a free cloud service and now it supports free GPU! You can now improve your Python programming language coding skills.This is a small tutorial on how you can use Google Colaboratory's GPU free for training a neural network or CNN for free.

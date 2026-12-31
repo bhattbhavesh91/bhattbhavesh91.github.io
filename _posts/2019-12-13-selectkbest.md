@@ -17,7 +17,7 @@ So, I decided to create a video which will help you understand how SelectKBest w
 <p> <a href="https://www.youtube.com/watch?v=UW9U0bYJ-Ys">Click here to view the video</a>.</p>
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/UW9U0bYJ-Ys" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <iframe loading="lazy" src="https://www.youtube.com/embed/UW9U0bYJ-Ys" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
 </div>
 
 ### Want to know more about me?

@@ -3,7 +3,7 @@ title:  "Transforming Categorical to Numerical for Prediction"
 date:   2018-02-17 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "This video demonstrates transforming categorical variables to numerical variables while making a prediction."
 ---
 
 This video demonstrates transforming categorical variables to numerical variables while making a prediction.

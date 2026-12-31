@@ -3,7 +3,7 @@ title:  "Documenting Python Flask RESTful API with Swagger"
 date:   2019-03-13 17:00:00
 categories: [python]
 tags: [python]
-
+description: "In this tutorial, we will walk through a simple example to demonstrate how you can integrate swagger ui with your python flask applications using flassger library in python."
 ---
 
 In this tutorial, we will walk through a simple example to demonstrate how you can integrate swagger ui with your python flask applications using flassger library in python. I hope you all like it.

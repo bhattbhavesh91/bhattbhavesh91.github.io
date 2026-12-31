@@ -3,10 +3,10 @@ title:  "Accuracy, Recall, Precision, F1 Score in Python from scratch"
 date:   2018-12-29 17:00:00
 categories: [machine-learning]
 tags: []
-
+description: "In this tutorial, learn how to implement classification evaluation metrics—Accuracy, Recall, Precision, and F1 Score—from scratch in Python using NumPy."
 ---
 
-Violin plots are similar to box plots, except that they also show the probability density of the data at different values, usually smoothed by a kernel density estimator. This tutorial will help you interpret a violin plot using the seaborn library.
+In this tutorial, learn how to implement classification evaluation metrics—Accuracy, Recall, Precision, and F1 Score—from scratch in Python using NumPy.
 
 
 ## To view the video

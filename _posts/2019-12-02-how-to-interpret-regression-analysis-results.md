@@ -17,7 +17,7 @@ I decided to create a video which will help you interpret the summary table from
 <p> <a href="https://www.youtube.com/watch?v=U7D1h5bbpcs">Click here to view the video</a>.</p>
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/U7D1h5bbpcs" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <iframe loading="lazy" src="https://www.youtube.com/embed/U7D1h5bbpcs" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
 </div>
 
 ### Want to know more about me?

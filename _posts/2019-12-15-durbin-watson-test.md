@@ -20,7 +20,7 @@ So, In this video, I'll define the Hypothesis for the Durbin-Watson Statistic al
 <p> <a href="https://www.youtube.com/watch?v=FiBBpscb6es">Click here to view the video</a>.</p>
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/FiBBpscb6es" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <iframe loading="lazy" src="https://www.youtube.com/embed/FiBBpscb6es" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
 </div>
 
 ### Want to know more about me?

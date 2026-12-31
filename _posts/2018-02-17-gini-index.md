@@ -3,7 +3,7 @@ title:  "Gini index based Decision Tree"
 date:   2018-02-17 16:00:00
 categories: [decision-tree]
 tags: [decision-tree]
-
+description: "How does a Decision Tree Work? A Decision Tree recursively splits training data into subsets based on the value of a single attribute."
 ---
 
 How does a Decision Tree Work? A Decision Tree recursively splits training data into subsets based on the value of a single attribute. Splitting stops when every subset is pure (all elements belong to a single class)

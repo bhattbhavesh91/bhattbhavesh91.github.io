@@ -3,7 +3,7 @@ title:  "What is ExtraTrees Classifier?"
 date:   2019-05-25 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "ExtraTrees Classifier is an ensemble method which is much faster than RandomForest yet equall accurate."
 ---
 
 ExtraTrees Classifier is an ensemble method which is much faster than RandomForest yet equall accurate. Extra trees seem much faster (about three times) than the random forest method (at, least, in scikit-learn implementation). This is consistent with the theoretical construction of the two learners.

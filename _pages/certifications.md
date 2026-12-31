@@ -1,6 +1,7 @@
 ---
 permalink: /certifications/
 title: "Certifications"
+description: "Professional certifications earned by Bhavesh Bhatt, including Google Cloud Professional Data Engineer and Data Storytelling for Business."
 ---
 
 [Google Cloud Professional Data Engineer Certification](https://www.credential.net/58873c32-ba31-4c7a-b84c-c87866aa6751){:target="_blank"}
@@ -26,5 +27,3 @@ title: "Certifications"
 <a href="https://medium.com/@bhattbhavesh91" target="_blank"><img class="ai-subscribed-social-icon" src="/assets/images/medium.png" width="30" height="30"></a>
 <a href="https://linktr.ee/bhattbhavesh91" target="_blank"><img class="ai-subscribed-social-icon" src="/assets/images/linktree.png" width="30" height="30"></a>
 <a href="https://about.me/bhattbhavesh91/" target="_blank"><img class="ai-subscribed-social-icon" src="/assets/images/aboutdotme1.png" width="30" height="30"></a>
-
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fbhattbhavesh91.github.io%2Fabout%2F&count_bg=%23433DC8&title_bg=%23555555&icon=&icon_color=%23FFFFFF&title=Website+Visits&edge_flat=true)](https://hits.seeyoufarm.com)

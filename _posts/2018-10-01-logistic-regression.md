@@ -3,7 +3,7 @@ title:  "Basic intuition of Logistic Regression"
 date:   2018-10-01 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "This is a small video which gives you a simple idea as to how Logistic Regression works."
 ---
 
 This is a small video which gives you a simple idea as to how Logistic Regression works.

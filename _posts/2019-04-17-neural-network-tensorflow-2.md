@@ -3,7 +3,7 @@ title:  "Build a Simple Neural Network with TensorFlow 2.0 in Google Colab"
 date:   2019-04-17 17:00:00
 categories: [deep-learning]
 tags: [deep-learning]
-
+description: "Let's create a simple XOR based Neural Network with TensorFlow 2.0. Google Colaboratory is a free Jupyter notebook environment that requires no setup and runs entirely in the Cloud."
 ---
 
 Let's create a simple XOR based Neural Network with TensorFlow 2.0.

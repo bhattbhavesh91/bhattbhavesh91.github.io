@@ -3,7 +3,7 @@ title:  "Grubbs Test for Outlier Detection using Python"
 date:   2019-08-17 17:00:00
 categories: [outlier-detection]
 tags: [outlier-detection]
-
+description: "Grubbs' test (Grubbs 1969 and Stefansky 1972) is used to detect a single outlier in a univariate data set that follows an approximately normal distribution."
 ---
 
 Grubbs' test (Grubbs 1969 and Stefansky 1972) is used to detect a single outlier in a univariate data set that follows an approximately normal distribution. In this video, I will try to present a simple example on how this test works and basic understanding of how you can use it using Python.

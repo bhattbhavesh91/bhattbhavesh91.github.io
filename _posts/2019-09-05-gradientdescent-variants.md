@@ -3,7 +3,7 @@ title:  "Stochastic vs Batch vs Mini-Batch Gradient Descent"
 date:   2019-09-05 17:00:00
 categories: [linear-regression]
 tags: [linear-regression]
-
+description: "Batch gradient descent computes the gradient using the whole dataset whereas Stochastic uses one training example and Mini-Batch uses a batch of 32 or 64 samples."
 ---
 
 Batch gradient descent computes the gradient using the whole dataset whereas Stochastic uses one training example and Mini-Batch uses a batch of 32 or 64 samples. In this video, I'll bring out the differences of all 3 using Python.

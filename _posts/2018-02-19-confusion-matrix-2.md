@@ -3,7 +3,7 @@ title:  "Confusion in confusion matrix resolved using Pandas Python"
 date:   2018-02-19 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "In this video, I'll show you a simple guide to implement confusion matrix from scratch using Pandas library in Python."
 ---
 
 In this video, I'll show you a simple guide to implement confusion matrix from scratch using Pandas library in Python.

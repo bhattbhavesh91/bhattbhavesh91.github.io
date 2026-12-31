@@ -3,7 +3,7 @@ title:  "Outlier Detection and Removal using Pandas Python"
 date:   2018-02-17 12:00:00
 categories: [pandas]
 tags: [pandas]
-
+description: "This is a small tutorial on how to remove outlier values using Pandas library!"
 ---
 
 This is a small tutorial on how to remove outlier values using Pandas library!

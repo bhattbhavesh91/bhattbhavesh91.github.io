@@ -3,7 +3,7 @@ title:  "Hyperparameter Tuning & Cross Validation using Scikit Learn"
 date:   2019-01-01 17:00:00
 categories: []
 tags: []
-
+description: "Hyperparameters are the magic numbers of machine learning. We're going to learn how to find them in a more intelligent way than just trial-and-error."
 ---
 
 Hyperparameters are the magic numbers of machine learning. We're going to learn how to find them in a more intelligent way than just trial-and-error. We'll go over grid search on a Decision Tree.

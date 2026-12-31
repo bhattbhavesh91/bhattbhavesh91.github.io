@@ -3,7 +3,7 @@ title:  "Confusion matrices... no longer confusing!"
 date:   2018-02-18 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "In this video, I'll show you a simple guide to confusion matrix terminology. Hope confusion matrices are no longer confusing."
 ---
 
 In this video, I'll show you a simple guide to confusion matrix terminology. Hope confusion matrices are no longer confusing.

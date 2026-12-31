@@ -3,7 +3,7 @@ title:  "Generalized ESD Test for Outlier Detection using Python"
 date:   2019-08-30 17:00:00
 categories: []
 tags: []
-
+description: "The Generalized Extreme Studentized Deviate (ESD) Test is a statistical test for outliers."
 ---
 
 The Generalized Extreme Studentized Deviate (ESD) Test is a statistical test for outliers. It is used on univariate data which follows an approximately normal distribution, and can be used to detect one or more outliers.

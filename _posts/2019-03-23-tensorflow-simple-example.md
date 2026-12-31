@@ -3,7 +3,7 @@ title:  "Tensorflow Basics in 5 Minutes"
 date:   2019-03-23 17:00:00
 categories: [deep-learning]
 tags: [deep-learning]
-
+description: "There are many introductory Tensorflow tutorials which start from building a linear regression model or to classify the MNIST dataset."
 ---
 
 There are many introductory Tensorflow tutorials which start from building a linear regression model or to classify the MNIST dataset. In this series of tutorials, I wish to explain what really goes behind tensorflow. How is it different from other libraries. Hope you all like it!

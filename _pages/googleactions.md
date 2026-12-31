@@ -1,6 +1,8 @@
 ---
 permalink: /assistantactions/
 title: "Google Actions"
+description: "Archive of Google Assistant Conversational Actions built by Bhavesh Bhatt (Decision Tree Trivia)."
+sitemap: false
 ---
 
 ### Google Assistant Trivia

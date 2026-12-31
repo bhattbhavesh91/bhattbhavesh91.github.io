@@ -3,7 +3,7 @@ title:  "Grid vs Random Search Hyperparameter Tuning using Python"
 date:   2019-06-14 17:00:00
 categories: [hyperparameter-tuning]
 tags: [hyperparameter-tuning]
-
+description: "In Grid Search, we try every combination of a preset list of values of the hyper-parameters and evaluate the model for each combination."
 ---
 
 In Grid Search, we try every combination of a preset list of values of the hyper-parameters and evaluate the model for each combination. The pattern followed here is similar to the grid, where all the values are placed in the form of a matrix. Each set of parameters is taken into consideration and the accuracy is noted. Once all the combinations are evaluated, the model with the set of parameters which give the top accuracy is considered to be the best.

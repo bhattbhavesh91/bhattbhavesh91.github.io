@@ -3,7 +3,7 @@ title:  "Lambda, Map, Filter, Reduce Functions in Python"
 date:   2018-11-02 17:00:00
 categories: [python]
 tags: [lambda ,map, filter, reduce, python]
-
+description: "The lambda, map, filter, and reduce functions simplify the job of working with lists. In this video, I will show you how to use each function in 1 simple example."
 ---
 
 The lambda, map, filter, and reduce functions simplify the job of working with lists.  In this video, I will show you how to use each function in 1 simple example.

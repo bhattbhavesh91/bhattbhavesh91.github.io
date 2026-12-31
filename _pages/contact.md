@@ -1,6 +1,7 @@
 ---
 permalink: /contact/
 title: "Contact"
+description: "Contact Bhavesh Bhatt for AI developer collaborations, product and GPU unboxing, corporate training, speaking engagements, and consulting inquiries."
 ---
 If you want to have a chat with me regarding work opportunities, paid collaborations, corporate training & product/GPU unboxing, feel free to write to me or connect with me. For audience metrics, past brand collaborations (including Google & NVIDIA ecosystem tutorials), and sponsorship formats, check out my [Collaborations & Media Kit]({{ '/collaborations/' | relative_url }}) page.
 
@@ -80,5 +81,3 @@ Summary of new videos & posts that I'll create will be shared once a month. Get 
 <a href="https://medium.com/@bhattbhavesh91" target="_blank"><img class="ai-subscribed-social-icon" src="/assets/images/medium.png" width="30" height="30"></a>
 <a href="https://linktr.ee/bhattbhavesh91" target="_blank"><img class="ai-subscribed-social-icon" src="/assets/images/linktree.png" width="30" height="30"></a>
 <a href="https://about.me/bhattbhavesh91/" target="_blank"><img class="ai-subscribed-social-icon" src="/assets/images/aboutdotme1.png" width="30" height="30"></a>
-
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fbhattbhavesh91.github.io%2Fabout%2F&count_bg=%23433DC8&title_bg=%23555555&icon=&icon_color=%23FFFFFF&title=Website+Visits&edge_flat=true)](https://hits.seeyoufarm.com)

@@ -3,7 +3,7 @@ title:  "Visualizing Decision Tree Boundary using Matplotlib"
 date:   2019-05-16 17:00:00
 categories: []
 tags: []
-
+description: "In this Matplotlib animation, I demonstrate the order in which splits are made based on the information gain while constructing a Decision Tree."
 ---
 
 In this Matplotlib animation, I demonstrate the order in which splits are made based on the information gain while constructing a Decision Tree. 

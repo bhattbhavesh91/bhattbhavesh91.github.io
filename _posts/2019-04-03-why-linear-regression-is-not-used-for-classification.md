@@ -3,7 +3,7 @@ title:  "Why Linear Regression is not suitable for Classification?"
 date:   2019-04-03 17:00:00
 categories: []
 tags: []
-
+description: "Linear Regression uses the historical relationship between an independent and a dependent variable to predict the future values of the dependent variable."
 ---
 
 Linear Regression uses the historical relationship between an independent and a dependent variable to predict the future values of the dependent variable. Can we use Linear Regression for a classification task?

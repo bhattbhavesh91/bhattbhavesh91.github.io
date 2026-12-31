@@ -3,7 +3,7 @@ title:  "Web Scraping Dynamic Graphs to CSV Files using Python"
 date:   2018-06-20 17:00:00
 categories: [python]
 tags: [python]
-
+description: "In this video, I'll explain how you can find the data behind an interactive chart or map using the inspector and save the data using python."
 ---
 
 In this video, I'll explain how you can find the data behind an interactive chart or map using the inspector and save the data using python.

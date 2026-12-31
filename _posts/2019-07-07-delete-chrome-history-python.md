@@ -3,7 +3,7 @@ title:  "Delete Specific Websites from Google Chrome History using Python"
 date:   2019-07-07 17:00:00
 categories: []
 tags: []
-
+description: "Learn how to selectively delete specific website entries (such as GitHub.com) from your Google Chrome browser history using a small Python script."
 ---
 
 Wouldn't it be nice to selectively delete Google Chrome History based on Websites. In this video, I have created a small Python script which deletes all instances of GitHub.com from the browser history ! I hope you find it useful 🙂

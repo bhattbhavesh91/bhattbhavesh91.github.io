@@ -3,7 +3,7 @@ title:  "What is Linearity in Linear Regression?"
 date:   2018-12-05 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "What is Linearity in Linear Regression? - Linearity in linear regression is the condition between the target variable and the weight vectors."
 ---
 
 What is Linearity in Linear Regression? - Linearity in linear regression is the condition between the target variable and the weight vectors. This video demonstrates the need of such a relationship.

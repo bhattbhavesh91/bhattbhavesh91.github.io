@@ -3,7 +3,7 @@ title:  "Simplest Interpretation on Violin Plots"
 date:   2018-12-29 17:00:00
 categories: [seaborn]
 tags: [seaborn]
-
+description: "Violin plots are similar to box plots, except that they also show the probability density of the data at different values, usually smoothed by a kernel density estimator."
 ---
 
 Violin plots are similar to box plots, except that they also show the probability density of the data at different values, usually smoothed by a kernel density estimator. This tutorial will help you interpret a violin plot using the seaborn library.

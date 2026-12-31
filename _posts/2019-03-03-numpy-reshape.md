@@ -3,7 +3,7 @@ title:  "What exactly is reshape(-1,1) in Numpy & Pandas (Python)?"
 date:   2019-03-03 17:00:00
 categories: []
 tags: []
-
+description: "In this simple demo, I plan to demystify the confusion surrounding reshape (-1,1) function. Hope it is helpful."
 ---
 
 In this simple demo, I plan to demystify the confusion surrounding reshape (-1,1) function. Hope it is helpful.

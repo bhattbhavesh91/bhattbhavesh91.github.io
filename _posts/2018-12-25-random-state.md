@@ -3,7 +3,7 @@ title:  "Random State in Train Test Split"
 date:   2018-12-25 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "This video demonstrates the importance of random state in Train Test Split."
 ---
 
 This video demonstrates the importance of random state in Train Test Split.

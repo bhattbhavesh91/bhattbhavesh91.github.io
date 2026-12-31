@@ -3,7 +3,7 @@ title:  "Voting Classifier, Simplest Example"
 date:   2018-12-26 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "This is a small video demonstrating a new category of classifiers called as voting classifier. Voting classifier is further subdivided into 2 categories - Hard and Soft!"
 ---
 
 This is a small video demonstrating a new category of classifiers called as voting classifier. Voting classifier is further subdivided into 2 categories - Hard and Soft! We will go in depth in the following video. 

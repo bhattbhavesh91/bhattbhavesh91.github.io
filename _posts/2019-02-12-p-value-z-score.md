@@ -3,7 +3,7 @@ title:  "P-Value calculation from Z Score"
 date:   2019-02-12 17:00:00
 categories: [statistics]
 tags: [statistics]
-
+description: "In this video, I will explain how you can calculate p-value using z score in pandas."
 ---
 
 In this video, I will explain how you can calculate p-value using z score in pandas.

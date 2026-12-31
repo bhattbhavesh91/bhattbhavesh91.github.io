@@ -3,7 +3,7 @@ title:  "Random Search for Hyper-parameter Optimization"
 date:   2019-07-26 17:00:00
 categories: [hyperparameter-tuning]
 tags: [hyperparameter-tuning]
-
+description: "Random search is a technique where random combinations of the hyperparameters are used to find the best solution for the built model."
 ---
 
 Random search is a technique where random combinations of the hyperparameters are used to find the best solution for the built model. It is similar to grid search, and yet it has proven to yield better results comparatively. 

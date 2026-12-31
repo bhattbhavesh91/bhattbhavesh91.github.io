@@ -3,7 +3,7 @@ title:  "Bank Statement Parser using Python"
 date:   2019-03-29 17:00:00
 categories: [python]
 tags: [python]
-
+description: "Digitizing documents is a challenge especially for Fintech companies. Companies use such details as an alternate data sources for ML models."
 ---
 
 Digitizing documents is a challenge especially for Fintech companies. Companies use such details as an alternate data sources for ML models. In this example, I created a simple API which reads Bank Statements & returns a response with all the transactions.

@@ -3,7 +3,7 @@ title:  "vLookup using Python & Pandas"
 date:   2018-02-10 17:00:00
 categories: [python]
 tags: [python]
-
+description: "This is a small tutorial on how to use Pandas for doing a simple vLookup."
 ---
 
 This is a small tutorial on how to use Pandas for doing a simple vLookup.

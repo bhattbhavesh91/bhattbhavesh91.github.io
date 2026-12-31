@@ -3,7 +3,7 @@ title:  "Visualizing Eigenvectors & Eigenvalues using Python"
 date:   2019-04-28 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "Eigenvalue & eigenvector are probably one of the most important concepts in linear algebra. Who can expect a simple equation like Av = λv is so significant?"
 ---
 
 Eigenvalue &  eigenvector are probably one of the most important concepts in linear algebra. Who can expect a simple equation like Av = λv is so significant? From machine learning, quantum computing, and physic, many mathematical and engineering problems can be solved by finding the eigenvalue and eigenvectors of a matrix.

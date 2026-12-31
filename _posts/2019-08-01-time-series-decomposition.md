@@ -3,7 +3,7 @@ title:  "Decomposition of Time Series into Trend, Seasonality & Residual from Sc
 date:   2019-08-01 17:00:00
 categories: []
 tags: []
-
+description: "Time series decomposition is a mathematical procedure which transforms a time series into multiple different time series."
 ---
 
 Time series decomposition is a mathematical procedure which transforms a time series into multiple different time series. The original time series is often split into 3 component series:

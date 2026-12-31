@@ -3,7 +3,7 @@ title:  "Dickey-Fuller test for Time Series Stationarity using Python"
 date:   2019-09-21 17:00:00
 categories: []
 tags: []
-
+description: "The Augmented Dickey Fuller Test (ADF) is unit root test for stationarity. It checks if your time series is stationary or not."
 ---
 
 The Augmented Dickey Fuller Test (ADF) is unit root test for stationarity. It checks if your time series is stationary or not. A stationary time series is one whose statistical properties such as mean, variance, autocorrelation, are all constant over time. Such statistics are useful as descriptors of future behavior only if the series is stationary.

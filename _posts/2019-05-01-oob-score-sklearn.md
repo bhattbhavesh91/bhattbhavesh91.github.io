@@ -3,7 +3,7 @@ title:  "Out-of-bag (OOB) score for Ensemble Classifiers in Sklearn"
 date:   2019-05-01 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "In the previous video we saw how OOB Score keeps around 36% of training data for validation. This allows the RandomForestClassifier to be fit and validated whilst being trained."
 ---
 
 In the previous video we saw how OOB_Score keeps around 36% of training data for validation.This allows the RandomForestClassifier to be fit and validated whilst being trained.

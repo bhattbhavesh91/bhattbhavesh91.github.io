@@ -3,7 +3,7 @@ title:  "Treat Missing Data in Python Pandas using dropna, fillna"
 date:   2019-03-14 17:00:00
 categories: [pandas]
 tags: [pandas]
-
+description: "Most datasets contain \"missing values\", meaning that the data is incomplete. Deciding how to handle missing values can be challenging!"
 ---
 
 Most datasets contain "missing values", meaning that the data is incomplete. Deciding how to handle missing values can be challenging! In this video, I'll cover all of the basics: how missing values are represented in pandas, how to locate them, and options for how to drop them or fill them in.

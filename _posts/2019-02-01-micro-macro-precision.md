@@ -3,7 +3,7 @@ title:  "Micro & Macro Precision for Imbalanced Multi-class Classification"
 date:   2019-02-01 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "I'll explain how you can use precision micro & precision macro as evaluation metrics for multi-class imbalance problems."
 ---
 
 I'll explain how you can use precision micro & precision macro as evaluation metrics for multi-class imbalance problems.

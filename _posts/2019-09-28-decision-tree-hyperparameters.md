@@ -3,7 +3,7 @@ title:  "Decision Tree Hyperparameters : max_depth, min_samples_split, min_sampl
 date:   2019-09-28 17:00:00
 categories: []
 tags: []
-
+description: "In this video we will explore the most important hyper-parameters of Decision tree model and how they impact our model in term of over-fitting and under-fitting."
 ---
 
 In this video we will explore the most important hyper-parameters of Decision tree model and how they impact our model in term of over-fitting and under-fitting.

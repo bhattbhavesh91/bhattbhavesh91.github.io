@@ -3,7 +3,7 @@ title:  "Visualizing Eigenvectors using Matplotlib"
 date:   2019-06-12 17:00:00
 categories: []
 tags: []
-
+description: "Eigenvalue & eigenvector are probably one of the most important concepts in linear algebra. Who can expect a simple equation like Av = λv is so significant?"
 ---
 
 Eigenvalue &  eigenvector are probably one of the most important concepts in linear algebra. Who can expect a simple equation like Av = λv is so significant? From machine learning, quantum computing, and physic, many mathematical and engineering problems can be solved by finding the eigenvalue and eigenvectors of a matrix. Let’s not only discover what it is but also visualize it using Python.

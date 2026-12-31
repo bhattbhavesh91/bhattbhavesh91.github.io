@@ -3,7 +3,7 @@ title:  "Voting Classifier in Python"
 date:   2018-12-27 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "This is a small video demonstrating how you can use the voting classifier module in sklearn to create an ensemble of classifiers."
 ---
 
 This is a small video demonstrating how you can use the voting classifier module in sklearn to create an ensemble of classifiers. We will be creating both hard and soft voting classifiers.

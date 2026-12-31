@@ -3,7 +3,7 @@ title:  "Python based Bias-Variance Tradeoff example"
 date:   2018-11-10 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "End your bias about Bias and Variance. All machine learning models are incorrect. How do you decide the optimum model complexity using bias and variance."
 ---
 
 End your bias about Bias and Variance. All machine learning models are incorrect. How do you decide the optimum model complexity using bias and variance. Here is a simple python based example for the same.

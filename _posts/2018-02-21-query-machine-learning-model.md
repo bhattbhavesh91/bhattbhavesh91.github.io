@@ -3,7 +3,7 @@ title:  "How to Query a Machine Learning API in Python"
 date:   2018-02-22 17:00:00
 categories: [python]
 tags: [python]
-
+description: "This video explains you how you can query a Machine Learning based API in Python."
 ---
 
 This video explains you how you can query a Machine Learning based API in Python.

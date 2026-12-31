@@ -3,7 +3,7 @@ title:  "Undersampling for Handling Imbalanced Datasets"
 date:   2019-05-05 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "Whenever we do classification in ML, we often assume that target label is evenly distributed in our dataset."
 ---
 
 Whenever we do classification in ML, we often assume that target label is evenly distributed in our dataset. This helps the training algorithm to learn the features as we have enough examples for all the different cases. For example, in learning a spam filter, we should have good amount of data which corresponds to emails which are spam and non spam.

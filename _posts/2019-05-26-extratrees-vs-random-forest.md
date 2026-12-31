@@ -3,7 +3,7 @@ title:  "ExtraTrees Vs Random Forest Classifier in Scikit-Learn"
 date:   2019-05-26 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "Extra trees seem much faster (about three times) than the random forest method (at, least, in scikit-learn implementation)."
 ---
 
 Extra trees seem much faster (about three times) than the random forest method (at, least, in scikit-learn implementation). This is consistent with the theoretical construction of the two learners. In this video, I'm aim to prove that using scikit-learn.

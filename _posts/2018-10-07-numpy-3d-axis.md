@@ -3,7 +3,7 @@ title:  "Numpy Axis 3-Dimensional Intuition"
 date:   2018-10-07 17:00:00
 categories: [python]
 tags: [python]
-
+description: "This video aims at developing an intuition around how the axis works for a 3-dimensional numpy array."
 ---
 
 This video aims at developing an intuition around how the axis works for a 3-dimensional numpy array.

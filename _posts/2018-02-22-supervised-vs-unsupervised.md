@@ -3,7 +3,7 @@ title:  "Supervised & Unsupervised learning in layman's terms"
 date:   2018-02-22 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "This is a small video which explains the difference between supervised and unsupervised machine learning algorithms."
 ---
 
 This is a small video which explains the difference between supervised and unsupervised machine learning algorithms.

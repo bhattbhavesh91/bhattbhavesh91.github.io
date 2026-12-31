@@ -3,7 +3,7 @@ title:  "Multicollinearity - Why its bad?"
 date:   2019-06-12 17:00:00
 categories: []
 tags: []
-
+description: "Multicollinearity is like a villain who keeps hurting our hero (Regression model)."
 ---
 
 Multicollinearity is like a villain who keeps hurting our hero (Regression model). I have created a movie which shows the birth of the villain, how you can find him & smartly destroy him so that our hero triumphs everytime.

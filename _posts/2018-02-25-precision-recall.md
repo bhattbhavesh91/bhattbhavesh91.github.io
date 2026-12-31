@@ -3,7 +3,7 @@ title:  "Precision & Recall for a Machine Learning Model"
 date:   2018-02-25 17:00:00
 categories: [machine-learning]
 tags: [machine-learning]
-
+description: "Precision attempts to answer the following question: What proportion of positive identifications was actually correct?"
 ---
 
 Precision attempts to answer the following question: What proportion of positive identifications was actually correct?

@@ -3,7 +3,7 @@ title:  "Computing P-Value by Hand"
 date:   2018-12-05 17:00:00
 categories: [statistics]
 tags: [statistics]
-
+description: "This video is a brief intro to the concept of the p-value and how its computed for a given hypothesis statement."
 ---
 
 This video is a brief intro to the concept of the p-value and how its computed for a given hypothesis statement.

@@ -3,7 +3,7 @@ title:  "Variance Inflation Factor (VIF) for Detecting Multicolinearity in Pytho
 date:   2019-05-14 17:00:00
 categories: [multicollinearity]
 tags: [multicollinearity]
-
+description: "Colinearity is the state where two variables are highly correlated and contain similiar information about the variance within a given dataset."
 ---
 
 Colinearity is the state where two variables are highly correlated and contain similiar information about the variance within a given dataset. To detect colinearity among variables, simply create a correlation matrix and find variables with large absolute values. In R use the corr function and in python this can by accomplished by using numpy's corrcoef function.

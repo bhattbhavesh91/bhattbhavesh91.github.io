@@ -3,7 +3,7 @@ title:  "Visualizing Stochastic & Batch Gradient Descent"
 date:   2019-05-21 17:00:00
 categories: [linear-regression]
 tags: [linear-regression]
-
+description: "In this video I have used Matplotlib to bring out the difference between Stochastic and Batch Gradient Descent which are commonly used in Linear Regression."
 ---
 
 In this video I have used Matplotlib to bring out the difference between Stochastic and Batch Gradient Descent which are commonly used in Linear Regression.
