@@ -3,7 +3,7 @@ title: "Danfo.js: A Pandas-Like DataFrame Library for JavaScript"
 date: 2020-09-08 00:00:00
 categories: [data-science]
 tags: [Danfo.js, JavaScript, TensorFlow.js, pandas, DataFrames]
-description: "Explore Danfo.js—a high-performance JavaScript DataFrame library inspired by Python pandas and built on TensorFlow.js."
+description: "Explore Danfo.js, a high-performance JavaScript DataFrame library inspired by Python pandas and built on TensorFlow.js."
 ---
 
 **TL;DR:** **Danfo.js** brings a familiar **Python pandas-like `Series` and `DataFrame` API** to JavaScript and Node.js, backed by **TensorFlow.js** tensors for browser and full-stack data preprocessing.

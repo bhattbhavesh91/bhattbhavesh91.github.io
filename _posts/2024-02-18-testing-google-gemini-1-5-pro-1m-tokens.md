@@ -6,7 +6,7 @@ tags: [Gemini 1.5 Pro, long context, multimodal AI, Google AI, PDF, video analys
 description: "Hands-on tests of Google's Gemini 1.5 Pro 1-million-token context window across long PDF documents, images, and multi-minute video samples."
 ---
 
-**TL;DR:** **Google Gemini 1.5 Pro** scales native multimodal context up to **1 million tokens**—enough to ingest large PDFs, an hour of video, 11 hours of audio, or over 700,000 words in a single prompt. Here are hands-on tests across PDFs, images, and videos.
+**TL;DR:** **Google Gemini 1.5 Pro** scales native multimodal context up to **1 million tokens**, enough to ingest large PDFs, an hour of video, 11 hours of audio, or over 700,000 words in a single prompt. Here are hands-on tests across PDFs, images, and videos.
 
 ---
 

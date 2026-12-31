@@ -6,7 +6,7 @@ tags: [MuRIL, Google AI, BERT, Indian languages, TensorFlow Hub, NLP, Python]
 description: "Experiment with Google's MuRIL BERT-based model on TensorFlow Hub for multilingual NLP across Indian languages including transliterated text."
 ---
 
-**TL;DR:** **MuRIL (Multilingual Representations for Indian Languages)** is a BERT-based model from Google trained on 17 Indian languages and their transliterated forms—demonstrated here directly via **TensorFlow Hub** in Python.
+**TL;DR:** **MuRIL (Multilingual Representations for Indian Languages)** is a BERT-based model from Google trained on 17 Indian languages and their transliterated forms, demonstrated here directly via **TensorFlow Hub** in Python.
 
 * **Companion Repo:** [bhattbhavesh91/MuRIL-Tutorial on GitHub](https://github.com/bhattbhavesh91/MuRIL-Tutorial){:target="_blank"}
 

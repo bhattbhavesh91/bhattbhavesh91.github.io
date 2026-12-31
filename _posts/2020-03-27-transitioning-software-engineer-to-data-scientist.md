@@ -3,14 +3,14 @@ title: "My Path Transitioning from Software Engineer to Data Scientist"
 date: 2020-03-27 00:00:00
 categories: [career]
 tags: [career transition, software engineer, data scientist, BITS Pilani, career story]
-description: "How I transitioned from Software Engineering roles into Data Science and Machine Learning—what transferred directly and what I had to learn from scratch."
+description: "How I transitioned from Software Engineering roles into Data Science and Machine Learning, what transferred directly and what I had to learn from scratch."
 ---
 
-**TL;DR:** A candid walkthrough of my career transition from **Software Engineering** (MathWorks & Cisco Systems) into **Data Science & Machine Learning**—highlighting which engineering habits carry over and how to bridge the math and modeling gap.
+**TL;DR:** A candid walkthrough of my career transition from **Software Engineering** (MathWorks & Cisco Systems) into **Data Science & Machine Learning**, highlighting which engineering habits carry over and how to bridge the math and modeling gap.
 
 ---
 
-Many software engineers ask whether transitioning into Data Science means starting over from zero. Clean coding, debugging, and systems thinking transfer directly—while statistics, experimental rigor, and ML modeling fill in the rest.
+Many software engineers ask whether transitioning into Data Science means starting over from zero. Clean coding, debugging, and systems thinking transfer directly, while statistics, experimental rigor, and ML modeling fill in the rest.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=d70P_6nrD_I){:target="_blank"}

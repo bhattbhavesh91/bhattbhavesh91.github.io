@@ -6,7 +6,7 @@ tags: [MLOps, Machine Learning Engineering, Python, book review, deployment]
 description: "Review of 'Machine Learning Engineering with Python' as a practical starting point for managing the production ML lifecycle and MLOps."
 ---
 
-**TL;DR:** **Machine Learning Engineering with Python** provides a practical introduction to **MLOps**—covering how to take ML models out of notebooks and manage their full production lifecycle cleanly.
+**TL;DR:** **Machine Learning Engineering with Python** provides a practical introduction to **MLOps**, covering how to take ML models out of notebooks and manage their full production lifecycle cleanly.
 
 ---
 

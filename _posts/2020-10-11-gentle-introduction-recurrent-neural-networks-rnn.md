@@ -3,10 +3,10 @@ title: "A Gentle Introduction to Recurrent Neural Networks (RNN)"
 date: 2020-10-11 00:00:00
 categories: [deep-learning]
 tags: [RNN, Recurrent Neural Networks, sequence modeling, deep learning, NLP, time series]
-description: "An intuitive introduction to Recurrent Neural Networks (RNNs)—how hidden state recurrence models sequential text and time-series data."
+description: "An intuitive introduction to Recurrent Neural Networks (RNNs), how hidden state recurrence models sequential text and time-series data."
 ---
 
-**TL;DR:** **Recurrent Neural Networks (RNNs)** maintain an internal hidden state across time steps—feeding each step's output back into the next—to model sequential dependencies in text, audio, and time series.
+**TL;DR:** **Recurrent Neural Networks (RNNs)** maintain an internal hidden state across time steps, feeding each step's output back into the next, to model sequential dependencies in text, audio, and time series.
 
 ---
 

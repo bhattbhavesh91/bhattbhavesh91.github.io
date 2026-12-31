@@ -6,7 +6,7 @@ tags: [Auto-Sklearn, PipelineProfiler, AutoML, scikit-learn, Python]
 description: "Run automated machine learning over scikit-learn pipelines using Auto-Sklearn and inspect top candidate pipelines visually with PipelineProfiler."
 ---
 
-**TL;DR:** **Auto-Sklearn** combines meta-learning, Bayesian optimization, and automated ensembling over `scikit-learn`—and **PipelineProfiler** lets you visually compare every evaluated pipeline inside Jupyter.
+**TL;DR:** **Auto-Sklearn** combines meta-learning, Bayesian optimization, and automated ensembling over `scikit-learn`, and **PipelineProfiler** lets you visually compare every evaluated pipeline inside Jupyter.
 
 * **Companion Notebook:** [autosklearn-classification.ipynb on GitHub](https://github.com/bhattbhavesh91/auto-sklearn-tutorial/blob/master/autosklearn-classification.ipynb){:target="_blank"}
 

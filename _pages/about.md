@@ -1,7 +1,7 @@
 ---
 permalink: /about/
 title: "About Me"
-description: "About Bhavesh Bhatt—Lead AI Engineer in Bengaluru, Google Developer Expert in Machine Learning, GitHub Star, educator, and author of 325+ AI/ML tutorials."
+description: "About Bhavesh Bhatt, Lead AI Engineer in Bengaluru, Google Developer Expert in Machine Learning, GitHub Star, educator, and author of 325+ AI/ML tutorials."
 classes: wide
 ---
 
@@ -50,7 +50,7 @@ In order to give back to the community from which I learnt so much I started cre
 
 ## Brand & Ecosystem Collaborations
 
-As an AI educator and technical content creator, I also collaborate with cloud, AI hardware, and developer-tool teams—including work across the **Google** and **NVIDIA** ecosystems, **DataStax**, **Timescale**, **Neo4j**, and AI startups—on sponsored technical tutorials, GPU/AI hardware reviews, and developer workshops. See the [Collaborations & Media Kit]({{ '/collaborations/' | relative_url }}) page for audience metrics, formats, and representative work.
+As an AI educator and technical content creator, I also collaborate with cloud, AI hardware, and developer-tool teams (including work across the **Google** and **NVIDIA** ecosystems, **DataStax**, **Timescale**, **Neo4j**, and AI startups) on sponsored technical tutorials, GPU/AI hardware reviews, and developer workshops. See the [Collaborations & Media Kit]({{ '/collaborations/' | relative_url }}) page for audience metrics, formats, and representative work.
 
 To view my Machine Learning based YouTube channel &#10230; [Click here](https://youtube.com/BhaveshBhatt8791){:target="_blank"}   
 

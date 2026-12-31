@@ -6,7 +6,7 @@ tags: [CatBoost, gradient boosting, categorical features, Google Colab, GPU, Pyt
 description: "Train CatBoost gradient-boosted decision trees with native categorical feature handling on Google Colab's free GPU in Python."
 ---
 
-**TL;DR:** **CatBoost** is a high-performance gradient boosting library built for **native categorical feature handling** (`cat_features`) and fast **GPU training**—demonstrated step by step on a free Google Colab GPU.
+**TL;DR:** **CatBoost** is a high-performance gradient boosting library built for **native categorical feature handling** (`cat_features`) and fast **GPU training**, demonstrated step by step on a free Google Colab GPU.
 
 * **Companion Repo:** [bhattbhavesh91/catboost-tutorial on GitHub](https://github.com/bhattbhavesh91/catboost-tutorial){:target="_blank"}
 

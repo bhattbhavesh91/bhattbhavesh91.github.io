@@ -6,7 +6,7 @@ tags: [free courses, data science, machine learning, statistics, learning resour
 description: "Recommended free online courses and channels to learn Python, statistics, data science, and machine learning from scratch."
 ---
 
-**TL;DR:** You don't need expensive bootcamps to break into ML—here are high-quality, completely free online courses and channels covering statistics, Python, and machine learning fundamentals.
+**TL;DR:** You don't need expensive bootcamps to break into ML, here are high-quality, completely free online courses and channels covering statistics, Python, and machine learning fundamentals.
 
 ---
 

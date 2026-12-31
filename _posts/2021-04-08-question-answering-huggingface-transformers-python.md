@@ -12,7 +12,7 @@ description: "Implement an extractive Question Answering pipeline over context p
 
 ---
 
-Extractive QA models take a `(question, context)` pair and predict the start and end token positions of the answer directly inside the provided passage—great for fast, grounded answers without hallucination.
+Extractive QA models take a `(question, context)` pair and predict the start and end token positions of the answer directly inside the provided passage, great for fast, grounded answers without hallucination.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=J76T73cpu8Q){:target="_blank"}

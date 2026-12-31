@@ -6,7 +6,7 @@ tags: [weight initialization, backpropagation, neural networks, deep learning, s
 description: "Understand why initializing all weights in a neural network to zero breaks backpropagation through symmetry and stalls learning, with a Python notebook demo."
 ---
 
-**TL;DR:** Initializing all weights of a neural network to **zero** causes every neuron in a layer to compute the exact same activation and receive the exact same gradient during **backpropagation**—preventing symmetry breaking so the network behaves like a single linear unit.
+**TL;DR:** Initializing all weights of a neural network to **zero** causes every neuron in a layer to compute the exact same activation and receive the exact same gradient during **backpropagation**, preventing symmetry breaking so the network behaves like a single linear unit.
 
 * **Companion Repo:** [bhattbhavesh91/zero-weight-neural-network-demo on GitHub](https://github.com/bhattbhavesh91/zero-weight-neural-network-demo){:target="_blank"}
 
@@ -18,7 +18,7 @@ A classic deep learning interview question asks what happens if you set every we
 
 1. **Identical activations:** Every hidden unit in a layer outputs the exact same value on the forward pass.
 2. **Identical gradients:** Backpropagation computes identical weight updates for every hidden unit in that layer.
-3. **No feature diversity:** Even after thousands of epochs, neurons remain clones of each other instead of learning distinct features—which is why random initialization (such as Xavier/Glorot or He initialization) is essential.
+3. **No feature diversity:** Even after thousands of epochs, neurons remain clones of each other instead of learning distinct features, which is why random initialization (such as Xavier/Glorot or He initialization) is essential.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=LBMVyXfZQy0){:target="_blank"}

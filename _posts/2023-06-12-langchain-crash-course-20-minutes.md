@@ -3,10 +3,10 @@ title: "LangChain Crash Course: Learn LangChain in 20 Minutes"
 date: 2023-06-12 05:45:05
 categories: [generative-ai]
 tags: [LangChain, LLM, prompt templates, chains, agents, memory, Python]
-description: "A 20-minute Python quickstart crash course covering LangChain's core building blocks—LLMs, prompt templates, chains, agents, and memory."
+description: "A 20-minute Python quickstart crash course covering LangChain's core building blocks, LLMs, prompt templates, chains, agents, and memory."
 ---
 
-**TL;DR:** Get up and running with **LangChain** in 20 minutes—covering **LLM wrappers, prompt templates, chains, tools/agents, and conversational memory** in a practical Python notebook.
+**TL;DR:** Get up and running with **LangChain** in 20 minutes, covering **LLM wrappers, prompt templates, chains, tools/agents, and conversational memory** in a practical Python notebook.
 
 * **Companion Notebook:** [langchain-crash-course-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/langchain-crashcourse/blob/main/langchain-crash-course-notebook.ipynb){:target="_blank"}
 

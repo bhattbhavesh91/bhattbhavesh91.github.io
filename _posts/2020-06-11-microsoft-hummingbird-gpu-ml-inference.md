@@ -6,7 +6,7 @@ tags: [Microsoft Hummingbird, PyTorch, scikit-learn, XGBoost, LightGBM, GPU infe
 description: "Compile trained scikit-learn, XGBoost, and LightGBM models into PyTorch tensor computations for fast GPU inference using Microsoft Hummingbird."
 ---
 
-**TL;DR:** **Microsoft Hummingbird** compiles trained traditional ML models (`scikit-learn`, `XGBoost`, `LightGBM`) directly into **PyTorch tensor operations**—unlocking fast **GPU-accelerated batch inference** without retraining.
+**TL;DR:** **Microsoft Hummingbird** compiles trained traditional ML models (`scikit-learn`, `XGBoost`, `LightGBM`) directly into **PyTorch tensor operations**, unlocking fast **GPU-accelerated batch inference** without retraining.
 
 * **Companion Repo:** [bhattbhavesh91/hummingbird-demo on GitHub](https://github.com/bhattbhavesh91/hummingbird-demo){:target="_blank"}
 * **Upstream Library:** [microsoft/hummingbird on GitHub](https://github.com/microsoft/hummingbird){:target="_blank"}

@@ -6,7 +6,7 @@ tags: [TensorFlow, tf.experimental.numpy, NumPy, GPU acceleration, Python]
 description: "Run NumPy-compatible array operations on GPUs and TPUs using TensorFlow's tf.experimental.numpy module in Python."
 ---
 
-**TL;DR:** TensorFlow's **`tf.experimental.numpy`** implements a large subset of the **NumPy API** backed by TensorFlow tensors—letting familiar NumPy array operations execute directly on **GPUs and TPUs**.
+**TL;DR:** TensorFlow's **`tf.experimental.numpy`** implements a large subset of the **NumPy API** backed by TensorFlow tensors, letting familiar NumPy array operations execute directly on **GPUs and TPUs**.
 
 * **Companion Repo:** [bhattbhavesh91/tf-numpy-example on GitHub](https://github.com/bhattbhavesh91/tf-numpy-example){:target="_blank"}
 

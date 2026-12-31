@@ -6,7 +6,7 @@ tags: [Polars, RAPIDS cuDF, NVIDIA GPU, dataframes, data processing, Python]
 description: "Run your existing Polars lazy queries on NVIDIA GPUs powered by RAPIDS cuDF for up to 10x faster data processing on large datasets with zero code changes."
 ---
 
-**TL;DR:** Polars' GPU engine, backed by **NVIDIA RAPIDS cuDF**, accelerates large-scale DataFrame queries by up to **10x** over CPU execution—processing hundreds of millions of rows in seconds with zero rewrites to your existing Polars code.
+**TL;DR:** Polars' GPU engine, backed by **NVIDIA RAPIDS cuDF**, accelerates large-scale DataFrame queries by up to **10x** over CPU execution, processing hundreds of millions of rows in seconds with zero rewrites to your existing Polars code.
 
 * **Companion Notebook:** [polars-cudf-gpu-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/polars-on-gpu/blob/main/polars-cudf-gpu-notebook.ipynb){:target="_blank"}
 

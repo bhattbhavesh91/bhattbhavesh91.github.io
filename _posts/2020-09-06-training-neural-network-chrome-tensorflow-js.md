@@ -6,7 +6,7 @@ tags: [TensorFlow.js, browser ML, JavaScript, neural networks, WebGL]
 description: "Train a neural network directly inside Google Chrome using TensorFlow.js with WebGL acceleration and zero backend server."
 ---
 
-**TL;DR:** With **TensorFlow.js**, you can define, train, and run neural networks completely **inside the browser** using WebGL GPU acceleration—keeping user data client-side with zero backend server inference costs.
+**TL;DR:** With **TensorFlow.js**, you can define, train, and run neural networks completely **inside the browser** using WebGL GPU acceleration, keeping user data client-side with zero backend server inference costs.
 
 * **Companion Repo:** [bhattbhavesh91/tf-js-example-2 on GitHub](https://github.com/bhattbhavesh91/tf-js-example-2/){:target="_blank"}
 

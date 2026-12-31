@@ -1,11 +1,11 @@
 ---
 permalink: /collaborations/
 title: "Collaborations & Media Kit"
-description: "Partner with Bhavesh Bhatt—AI creator, Lead AI Engineer, Google Developer Expert in ML, and GitHub Star (110K+ YouTube subscribers)—for sponsored technical videos, GPU/AI hardware reviews, and developer tutorials."
+description: "Partner with Bhavesh Bhatt (AI creator, Lead AI Engineer, Google Developer Expert in ML, and GitHub Star with 110K+ YouTube subscribers) for sponsored technical videos, GPU/AI hardware reviews, and developer tutorials."
 classes: wide
 ---
 
-**TL;DR:** **Bhavesh Bhatt** is an India-based AI Engineer, educator, and technical content creator (**Bengaluru, India**) reaching **110K+ YouTube subscribers**, **6M+ views**, and **2,400+ GitHub followers**. I partner with cloud providers, AI hardware teams, and developer-tool companies—including work across the **Google** and **NVIDIA** ecosystems—for sponsored technical video tutorials, hardware/GPU unboxing and benchmarks, and reproducible companion blog posts.
+**TL;DR:** **Bhavesh Bhatt** is an India-based AI Engineer, educator, and technical content creator (**Bengaluru, India**) reaching **110K+ YouTube subscribers**, **6M+ views**, and **2,400+ GitHub followers**. I partner with cloud providers, AI hardware teams, and developer-tool companies (including work across the **Google** and **NVIDIA** ecosystems) for sponsored technical video tutorials, hardware/GPU unboxing and benchmarks, and reproducible companion blog posts.
 
 ---
 
@@ -23,7 +23,7 @@ classes: wide
 ## Collaboration Formats
 
 1. **Sponsored Technical Deep-Dive Videos + Companion Blog Posts:** End-to-end hands-on tutorials featuring real code, reproducible GitHub notebooks, and a structured companion article on `bhattbhavesh91.github.io` (indexed in `/llms.txt`, `/sitemap.xml`, `/feed.xml`, and Schema.org `TechArticle` JSON-LD).
-2. **AI Hardware & GPU Unboxing, Setup & Benchmarks:** Practical developer walkthroughs covering desktop AI workstations, GPUs, and edge devices—from unboxing and initial OS setup to real LLM inference and fine-tuning benchmarks.
+2. **AI Hardware & GPU Unboxing, Setup & Benchmarks:** Practical developer walkthroughs covering desktop AI workstations, GPUs, and edge devices, from unboxing and initial OS setup to real LLM inference and fine-tuning benchmarks.
 3. **Developer SDK, API & Platform Launches:** Focused walkthroughs showing engineers how to integrate new models, vector databases, data-extraction APIs, or agent frameworks in Python.
 4. **Conference Talks, Keynotes & Workshops:** Technical sessions for developer summits and enterprise engineering teams (past stages include Google I/O, DevFest, and GraphSummit).
 

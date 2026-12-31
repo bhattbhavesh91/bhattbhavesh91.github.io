@@ -6,7 +6,7 @@ tags: [Top2Vec, BERT, topic modeling, semantic search, embeddings, NLP, Python]
 description: "Discover coherent document topics automatically without specifying the number of clusters upfront using Top2Vec in Python."
 ---
 
-**TL;DR:** **Top2Vec** automatically discovers the number of topics in a corpus by jointly embedding **documents, words, and topics**—allowing semantic topic modeling and topic search with zero manual hyperparameter guessing.
+**TL;DR:** **Top2Vec** automatically discovers the number of topics in a corpus by jointly embedding **documents, words, and topics**, allowing semantic topic modeling and topic search with zero manual hyperparameter guessing.
 
 * **Companion Repo:** [bhattbhavesh91/Top2Vec-Demo on GitHub](https://github.com/bhattbhavesh91/Top2Vec-Demo){:target="_blank"}
 * **Upstream Library:** [ddangelov/Top2Vec on GitHub](https://github.com/ddangelov/Top2Vec){:target="_blank"}

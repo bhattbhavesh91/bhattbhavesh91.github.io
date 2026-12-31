@@ -6,7 +6,7 @@ tags: [data science career, masters degree, online courses, learning path]
 description: "Comparing the pros and tradeoffs of pursuing a formal Master's degree versus structured online courses when breaking into Data Science."
 ---
 
-**TL;DR:** A **Master's degree** provides structured depth, alumni networks, and academic credibility, whereas **online courses** offer lower cost, faster iteration, and flexibility—here is how to weigh both paths based on your background.
+**TL;DR:** A **Master's degree** provides structured depth, alumni networks, and academic credibility, whereas **online courses** offer lower cost, faster iteration, and flexibility, here is how to weigh both paths based on your background.
 
 ---
 

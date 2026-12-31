@@ -6,13 +6,13 @@ tags: [TensorFlow 2, Keras, linear regression, neural networks, Python]
 description: "Implement simple linear regression as a single-unit Dense layer in TensorFlow 2.0 and Keras in Python."
 ---
 
-**TL;DR:** Implement classical **linear regression** (`y = wx + b`) using a single `tf.keras.layers.Dense(1)` neuron in **TensorFlow 2.0**—bridging statistical regression directly into neural network syntax.
+**TL;DR:** Implement classical **linear regression** (`y = wx + b`) using a single `tf.keras.layers.Dense(1)` neuron in **TensorFlow 2.0**, bridging statistical regression directly into neural network syntax.
 
 * **Companion Repo:** [bhattbhavesh91/simple-linear-regression-tensorflow2.0 on GitHub](https://github.com/bhattbhavesh91/simple-linear-regression-tensorflow2.0){:target="_blank"}
 
 ---
 
-A single linear neuron trained with mean squared error (`mse`) loss and gradient descent is mathematically equivalent to linear regression—making it the cleanest way to introduce Keras `Sequential`, `compile`, and `fit`.
+A single linear neuron trained with mean squared error (`mse`) loss and gradient descent is mathematically equivalent to linear regression, making it the cleanest way to introduce Keras `Sequential`, `compile`, and `fit`.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=00NtS8XDR-U){:target="_blank"}

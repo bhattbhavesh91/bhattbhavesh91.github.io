@@ -12,7 +12,7 @@ description: "Run pretrained transformer sentiment analysis in 5 lines of Python
 
 ---
 
-Hugging Face's `pipeline` API wraps tokenization, pretrained model inference, and label post-processing into a single high-level function—making transformer-based sentiment classification trivial to integrate in Python.
+Hugging Face's `pipeline` API wraps tokenization, pretrained model inference, and label post-processing into a single high-level function, making transformer-based sentiment classification trivial to integrate in Python.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=gpyl4N6Txo8){:target="_blank"}

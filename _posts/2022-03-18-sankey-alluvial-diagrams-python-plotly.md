@@ -12,7 +12,7 @@ description: "Step-by-step guide to creating interactive Sankey and Alluvial flo
 
 ---
 
-Whenever you need to show how quantities split and merge across stages—such as user conversion funnels, budgets, or energy flows—**Sankey diagrams** communicate proportions far better than stacked bar charts.
+Whenever you need to show how quantities split and merge across stages, such as user conversion funnels, budgets, or energy flows, **Sankey diagrams** communicate proportions far better than stacked bar charts.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=yyVwvBUFRwY){:target="_blank"}

@@ -6,7 +6,7 @@ tags: [Softmax, activation function, multi-class classification, deep learning, 
 description: "Understand how the Softmax (normalized exponential) function converts raw logits into a valid probability distribution for multi-class classification."
 ---
 
-**TL;DR:** The **Softmax** function transforms a vector of `K` arbitrary real-valued logits into a probability distribution of `K` positive values that sum to `1`—making it the standard output layer for multi-class classification and Transformer attention scores.
+**TL;DR:** The **Softmax** function transforms a vector of `K` arbitrary real-valued logits into a probability distribution of `K` positive values that sum to `1`, making it the standard output layer for multi-class classification and Transformer attention scores.
 
 ---
 

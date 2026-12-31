@@ -10,7 +10,7 @@ description: "Visual intuition for how the RMSProp optimizer scales parameter le
 
 ---
 
-Unlike plain SGD—which uses the same step size along every axis—or AdaGrad—whose learning rate decays monotonically to zero—**RMSProp** maintains an exponentially weighted moving average of squared gradients so training keeps progressing smoothly.
+Unlike plain SGD, which uses the same step size along every axis, or AdaGrad, whose learning rate decays monotonically to zero, **RMSProp** maintains an exponentially weighted moving average of squared gradients so training keeps progressing smoothly.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=oYWmIaKX_OY){:target="_blank"}

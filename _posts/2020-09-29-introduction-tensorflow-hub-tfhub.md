@@ -6,7 +6,7 @@ tags: [TensorFlow Hub, TFHub, transfer learning, computer vision, landmark class
 description: "Get started with TensorFlow Hub (tfhub.dev) in Python by running a pretrained landmark classifier model in just a few lines of code."
 ---
 
-**TL;DR:** **TensorFlow Hub (`tfhub.dev`)** hosts thousands of reusable pretrained models and feature extractors—demonstrated here by running a landmark classification model in Python in minutes.
+**TL;DR:** **TensorFlow Hub (`tfhub.dev`)** hosts thousands of reusable pretrained models and feature extractors, demonstrated here by running a landmark classification model in Python in minutes.
 
 * **Companion Notebook:** [tf-hub-landmarks-classifier-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/tf-hub-landmarks-classifier-demo/blob/master/tf-hub-landmarks-classifier-notebook.ipynb){:target="_blank"}
 

@@ -3,7 +3,7 @@ title: "Accelerate Python Pandas Workflows Using PyPolars"
 date: 2021-01-15 00:00:00
 categories: [data-science]
 tags: [PyPolars, Polars, pandas, Rust, DataFrames, Python]
-description: "Benchmark PyPolars—a Rust-backed DataFrame library—against Python pandas for 2x to 10x faster data manipulation."
+description: "Benchmark PyPolars, a Rust-backed DataFrame library, against Python pandas for 2x to 10x faster data manipulation."
 ---
 
 **TL;DR:** **PyPolars** (now **Polars**) is a DataFrame library written in **Rust** with Apache Arrow memory layout that accelerates common pandas operations by **2x to 10x** on multi-core CPUs.

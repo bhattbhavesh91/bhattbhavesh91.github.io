@@ -6,7 +6,7 @@ tags: [Antigravity, AI Agent, Code Review, Python SDK, Agentic AI, Developer Too
 description: Step-by-step guide to building an autonomous AI Code Review Agent using Google's Antigravity 2.0 desktop app, the Antigravity Python SDK, and the Antigravity IDE.
 ---
 
-**TL;DR:** Learn how to build an autonomous **AI Code Review Agent** from scratch using the **Antigravity 2.0** ecosystem—combining the **Antigravity 2.0 desktop app**, the **Antigravity Python SDK**, custom **skills and context**, and live testing inside the **Antigravity IDE** to catch bugs and suggest performance optimizations automatically.
+**TL;DR:** Learn how to build an autonomous **AI Code Review Agent** from scratch using the **Antigravity 2.0** ecosystem, combining the **Antigravity 2.0 desktop app**, the **Antigravity Python SDK**, custom **skills and context**, and live testing inside the **Antigravity IDE** to catch bugs and suggest performance optimizations automatically.
 
 ---
 

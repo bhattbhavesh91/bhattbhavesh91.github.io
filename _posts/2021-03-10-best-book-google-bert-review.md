@@ -3,7 +3,7 @@ title: "Book Review: Getting Started with Google BERT"
 date: 2021-03-10 00:00:00
 categories: [nlp]
 tags: [BERT, transformers, NLP, Sudharsan Ravichandiran, book review]
-description: "Review of 'Getting Started with Google BERT' by Sudharsan Ravichandiran—covering BERT pretraining, fine-tuning, and variants like RoBERTa and ALBERT."
+description: "Review of 'Getting Started with Google BERT' by Sudharsan Ravichandiran, covering BERT pretraining, fine-tuning, and variants like RoBERTa and ALBERT."
 ---
 
 **TL;DR:** **Getting Started with Google BERT** by **Sudharsan Ravichandiran** provides an accessible, practical walkthrough of Transformer encoders, **BERT** pre-training (`MLM` + `NSP`), fine-tuning on downstream NLP tasks, and lighter variants.

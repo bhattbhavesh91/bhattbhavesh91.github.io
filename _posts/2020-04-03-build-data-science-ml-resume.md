@@ -6,7 +6,7 @@ tags: [resume, data science career, machine learning, portfolio, job search]
 description: "Practical guidelines for structuring a Data Science and Machine Learning resume so hiring managers immediately see measurable impact and technical depth."
 ---
 
-**TL;DR:** Hiring managers scan resumes in seconds—lead with quantifiable business impact, deployed ML projects with live GitHub links, and accurate skills rather than vague buzzwords or inflated tool lists.
+**TL;DR:** Hiring managers scan resumes in seconds, lead with quantifiable business impact, deployed ML projects with live GitHub links, and accurate skills rather than vague buzzwords or inflated tool lists.
 
 ---
 

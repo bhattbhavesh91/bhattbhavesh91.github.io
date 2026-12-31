@@ -10,7 +10,7 @@ description: "Build interactive geographic map dashboards from location datasets
 
 ---
 
-Geographic metrics—like regional sales, user signups, or public health counts—are immediately clearer on a map than in a table. Here we walk through connecting a dataset and configuring interactive Geo Maps in Google Data Studio.
+Geographic metrics, like regional sales, user signups, or public health counts, are immediately clearer on a map than in a table. Here we walk through connecting a dataset and configuring interactive Geo Maps in Google Data Studio.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=y1usHXRoD50){:target="_blank"}

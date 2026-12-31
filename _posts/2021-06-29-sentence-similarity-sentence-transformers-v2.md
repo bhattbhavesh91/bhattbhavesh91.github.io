@@ -12,7 +12,7 @@ description: "Generate dense sentence embeddings and compute semantic similarity
 
 ---
 
-Bag-of-words and TF-IDF match exact words rather than meaning. **Sentence Transformers** produce dense vector embeddings where semantically similar sentences sit close together—forming the backbone of semantic search and RAG retrieval.
+Bag-of-words and TF-IDF match exact words rather than meaning. **Sentence Transformers** produce dense vector embeddings where semantically similar sentences sit close together, forming the backbone of semantic search and RAG retrieval.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=iBY-PqJAAsU){:target="_blank"}

@@ -6,7 +6,7 @@ tags: [TensorFlow Lite, TFLite, quantization, edge AI, model compression, Python
 description: "Shrink TensorFlow Lite model sizes and speed up mobile CPU inference using post-training quantization with minimal accuracy drop."
 ---
 
-**TL;DR:** **Post-training quantization** in **TensorFlow Lite (TFLite)** converts float32 weights/activations to smaller representations (like float16 or int8)—cutting binary size dramatically and accelerating mobile and IoT CPU inference.
+**TL;DR:** **Post-training quantization** in **TensorFlow Lite (TFLite)** converts float32 weights/activations to smaller representations (like float16 or int8), cutting binary size dramatically and accelerating mobile and IoT CPU inference.
 
 * **Companion Notebook:** [tflite-part-2.ipynb on GitHub](https://github.com/bhattbhavesh91/tflite-tutorials/blob/master/tflite-part-2.ipynb){:target="_blank"}
 

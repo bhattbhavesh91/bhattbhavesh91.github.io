@@ -10,7 +10,7 @@ description: "Curated free textbooks, courses, and practical resources to build 
 
 ---
 
-Strong statistical intuition—distributions, hypothesis testing, confidence intervals, variance, and regression assumptions—is what separates reliable data science from blind model fitting. Here are the free resources I recommend most for mastering statistics cleanly.
+Strong statistical intuition, distributions, hypothesis testing, confidence intervals, variance, and regression assumptions, is what separates reliable data science from blind model fitting. Here are the free resources I recommend most for mastering statistics cleanly.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=924X7NUoVb8){:target="_blank"}

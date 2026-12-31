@@ -6,7 +6,7 @@ tags: [clean-text, text preprocessing, NLP, Unicode, PII redaction, Python]
 description: "Normalize Unicode, strip URLs/emails/phone numbers, and clean noisy text datasets in Python with the clean-text library."
 ---
 
-**TL;DR:** Python's **`clean-text`** library turns messy web-scraped or user-generated text into clean normalized strings—fixing broken Unicode/mojibake and stripping or replacing URLs, emails, numbers, and punctuation in one call.
+**TL;DR:** Python's **`clean-text`** library turns messy web-scraped or user-generated text into clean normalized strings, fixing broken Unicode/mojibake and stripping or replacing URLs, emails, numbers, and punctuation in one call.
 
 * **Companion Repo:** [bhattbhavesh91/clean-text-demo on GitHub](https://github.com/bhattbhavesh91/clean-text-demo){:target="_blank"}
 * **Upstream Library:** [jfilter/clean-text on GitHub](https://github.com/jfilter/clean-text){:target="_blank"}

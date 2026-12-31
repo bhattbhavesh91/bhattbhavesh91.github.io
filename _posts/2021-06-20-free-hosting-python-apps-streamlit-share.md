@@ -6,7 +6,7 @@ tags: [Streamlit, Streamlit Share, web apps, deployment, Python]
 description: "Deploy and share Python Streamlit data and ML web apps for free directly from a GitHub repository using Streamlit Share."
 ---
 
-**TL;DR:** Deploy **Streamlit** Python applications directly from a **GitHub** repository for free using **Streamlit Share**—turning notebooks and scripts into live shareable web apps without managing servers.
+**TL;DR:** Deploy **Streamlit** Python applications directly from a **GitHub** repository for free using **Streamlit Share**, turning notebooks and scripts into live shareable web apps without managing servers.
 
 * **Demo Repo:** [bhattbhavesh91/crypto-streamlit-tracker on GitHub](https://github.com/bhattbhavesh91/crypto-streamlit-tracker){:target="_blank"}
 

@@ -6,7 +6,7 @@ tags: [StatQuest, Josh Starmer, machine learning, book review, beginners]
 description: "Review of Dr. Josh Starmer's 'The StatQuest Illustrated Guide to Machine Learning' and why its visual explanations work well for ML beginners."
 ---
 
-**TL;DR:** **The StatQuest Illustrated Guide to Machine Learning** by **Dr. Josh Starmer** turns core supervised and unsupervised ML concepts—linear regression, decision trees, cross-validation, and more—into clear, visual step-by-step illustrations.
+**TL;DR:** **The StatQuest Illustrated Guide to Machine Learning** by **Dr. Josh Starmer** turns core supervised and unsupervised ML concepts, linear regression, decision trees, cross-validation, and more, into clear, visual step-by-step illustrations.
 
 ---
 

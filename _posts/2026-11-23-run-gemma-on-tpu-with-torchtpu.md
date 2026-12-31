@@ -3,10 +3,10 @@ title: "Forget CUDA! Run Gemma on a Free TPU Using Plain PyTorch (TorchTPU Tutor
 date: 2026-11-23 12:30:16
 categories: [generative-ai]
 tags: [TorchTPU, Google Gemma, Google Colab, TPU, TPU v5e-1, PyTorch, LLM inference, Generative AI]
-description: Learn how to run Google's Gemma open-weight language models on a free Google Colab TPU v5e-1 runtime using plain PyTorch and TorchTPU—no NVIDIA GPU or CUDA setup required.
+description: Learn how to run Google's Gemma open-weight language models on a free Google Colab TPU v5e-1 runtime using plain PyTorch and TorchTPU, no NVIDIA GPU or CUDA setup required.
 ---
 
-**TL;DR:** Using **TorchTPU** on **Google Colab's free TPU v5e-1** runtime, you can load and run **Google Gemma** open-weight models with plain **PyTorch**—without an NVIDIA GPU, CUDA drivers, or rewriting your model code—and accelerate inference using a compiled decode step.
+**TL;DR:** Using **TorchTPU** on **Google Colab's free TPU v5e-1** runtime, you can load and run **Google Gemma** open-weight models with plain **PyTorch**, without an NVIDIA GPU, CUDA drivers, or rewriting your model code, and accelerate inference using a compiled decode step.
 
 ---
 

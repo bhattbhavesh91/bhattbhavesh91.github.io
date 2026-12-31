@@ -6,7 +6,7 @@ tags: [data science projects, portfolio, applied ML, career advice]
 description: "How to pick original, high-signal Data Science and Machine Learning portfolio projects instead of repeating overused toy datasets."
 ---
 
-**TL;DR:** Skip generic Iris/Titanic notebooks—pick **Data Science projects** built around real data collection, clear problem framing, and end-to-end deployment so your portfolio stands out immediately.
+**TL;DR:** Skip generic Iris/Titanic notebooks, pick **Data Science projects** built around real data collection, clear problem framing, and end-to-end deployment so your portfolio stands out immediately.
 
 ---
 

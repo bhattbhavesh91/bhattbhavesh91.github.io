@@ -3,14 +3,14 @@ title: "8 Reasons to Think Twice Before Entering Machine Learning or Data Scienc
 date: 2020-05-24 00:00:00
 categories: [career]
 tags: [data science career, machine learning, hype vs reality, career advice]
-description: "An honest look at the realities of Data Science and Machine Learning—beyond the hype—so you know what day-to-day work actually involves."
+description: "An honest look at the realities of Data Science and Machine Learning, beyond the hype, so you know what day-to-day work actually involves."
 ---
 
 **TL;DR:** Before jumping into **Data Science or Machine Learning** purely for hype, consider the real day-to-day work: heavy data cleaning, SQL/ETL wrangling, ambiguous business requirements, continuous self-learning, and strict stakeholder communication.
 
 ---
 
-Separating marketing hype from real engineering work helps you decide whether Data Science genuinely matches your interests—and sets realistic expectations if you choose to pursue it.
+Separating marketing hype from real engineering work helps you decide whether Data Science genuinely matches your interests, and sets realistic expectations if you choose to pursue it.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=bRohws1bo1U){:target="_blank"}

@@ -6,7 +6,7 @@ tags: [ChatGPT, GPT-3.5, OpenAI, pyChatGPT, Python]
 description: "First look at OpenAI's ChatGPT (GPT-3.5) and how to interact with it programmatically from Python using pyChatGPT."
 ---
 
-**TL;DR:** An introductory walkthrough of **OpenAI's ChatGPT (GPT-3.5)**—how RLHF shapes its conversational behavior and how to query it from Python using `pyChatGPT`.
+**TL;DR:** An introductory walkthrough of **OpenAI's ChatGPT (GPT-3.5)**, how RLHF shapes its conversational behavior and how to query it from Python using `pyChatGPT`.
 
 ---
 

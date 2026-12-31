@@ -10,7 +10,7 @@ description: "How to build a diversified Data Science and Machine Learning portf
 
 ---
 
-Standing out in competitive hiring markets requires showing proof of work across data engineering, modeling, and deployment—not just listing completed course certificates.
+Standing out in competitive hiring markets requires showing proof of work across data engineering, modeling, and deployment, not just listing completed course certificates.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=Xmb-MXRaHk0){:target="_blank"}

@@ -3,10 +3,10 @@ title: "How I'd Learn NLP in 2024 (If I Had to Start Over)"
 date: 2024-01-09 03:30:00
 categories: [nlp]
 tags: [NLP roadmap, natural language processing, transformers, LLM, learning NLP]
-description: "A practical Natural Language Processing learning roadmap based on 9 years of industry experience—bridging classic NLP foundations, transformers, and modern LLMs."
+description: "A practical Natural Language Processing learning roadmap based on 9 years of industry experience, bridging classic NLP foundations, transformers, and modern LLMs."
 ---
 
-**TL;DR:** A step-by-step **NLP learning roadmap** distilled from 9 years of industry experience—covering the core text representation, sequence, transformer, and LLM concepts worth mastering first.
+**TL;DR:** A step-by-step **NLP learning roadmap** distilled from 9 years of industry experience, covering the core text representation, sequence, transformer, and LLM concepts worth mastering first.
 
 ---
 

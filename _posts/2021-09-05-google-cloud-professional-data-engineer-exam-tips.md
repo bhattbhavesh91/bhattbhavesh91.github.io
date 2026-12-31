@@ -10,7 +10,7 @@ description: "Preparation strategy, study resources, and exam experience for pas
 
 ---
 
-The **Google Cloud Certified Professional Data Engineer** exam tests real-world architecture judgment—choosing the right storage, streaming, batch processing, and ML tooling under latency, cost, and reliability constraints. This video walks through the exact resources and preparation plan that helped me pass.
+The **Google Cloud Certified Professional Data Engineer** exam tests real-world architecture judgment, choosing the right storage, streaming, batch processing, and ML tooling under latency, cost, and reliability constraints. This video walks through the exact resources and preparation plan that helped me pass.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=96kzG3ZqF6E){:target="_blank"}

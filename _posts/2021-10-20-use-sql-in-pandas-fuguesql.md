@@ -6,11 +6,11 @@ tags: [FugueSQL, fugue, pandas, SQL, data analytics, Python]
 description: "Use the Fugue (FugueSQL) Python library to write clean SQL queries directly over Python pandas DataFrames."
 ---
 
-**TL;DR:** **FugueSQL** (`fugue`) lets data analysts and data scientists run familiar **SQL queries directly on pandas DataFrames** inside Python notebooks—and scale the same SQL logic cleanly to Spark or Dask when needed.
+**TL;DR:** **FugueSQL** (`fugue`) lets data analysts and data scientists run familiar **SQL queries directly on pandas DataFrames** inside Python notebooks, and scale the same SQL logic cleanly to Spark or Dask when needed.
 
 ---
 
-Many data transformations—like complex multi-key joins or window aggregations—are much easier to express in SQL than chained pandas syntax. **FugueSQL** brings native SQL ergonomics directly into your pandas workflow.
+Many data transformations, like complex multi-key joins or window aggregations, are much easier to express in SQL than chained pandas syntax. **FugueSQL** brings native SQL ergonomics directly into your pandas workflow.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=eifQ8hlpcSg){:target="_blank"}

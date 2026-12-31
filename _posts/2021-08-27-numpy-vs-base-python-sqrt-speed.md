@@ -3,7 +3,7 @@ title: "NumPy vs. Base Python: When Scalar Math Beats np.sqrt"
 date: 2021-08-27 00:00:00
 categories: [python]
 tags: [NumPy, Python performance, math.sqrt, benchmarking, PyTorch DataLoader]
-description: "Benchmarking NumPy's sqrt against Python's built-in math.sqrt on scalar values—inspired by Andrej Karpathy's 10% DataLoader speedup tip."
+description: "Benchmarking NumPy's sqrt against Python's built-in math.sqrt on scalar values, inspired by Andrej Karpathy's 10% DataLoader speedup tip."
 ---
 
 **TL;DR:** Inspired by Andrej Karpathy's observation that switching scalar `np.sqrt` calls to Python's built-in `math.sqrt` sped up a PyTorch DataLoader by 10%, this quick benchmark compares **NumPy vs. base Python** for scalar vs. vectorized math.

@@ -6,7 +6,7 @@ tags: [LLM, Top-p sampling, Top-K sampling, nucleus sampling, decoding, generati
 description: "Understand how Top-K and Top-p (nucleus) sampling control creativity, coherence, and token selection in Large Language Models like GPT-3 and GPT-4."
 ---
 
-**TL;DR:** **Top-K sampling** restricts next-token choices to a fixed `K` highest-probability tokens, whereas **Top-p (nucleus) sampling** dynamically selects the smallest set of top tokens whose cumulative probability reaches `p`—balancing creativity and coherence across different prompt entropies.
+**TL;DR:** **Top-K sampling** restricts next-token choices to a fixed `K` highest-probability tokens, whereas **Top-p (nucleus) sampling** dynamically selects the smallest set of top tokens whose cumulative probability reaches `p`, balancing creativity and coherence across different prompt entropies.
 
 ---
 
@@ -17,13 +17,13 @@ When generating text, an LLM predicts a probability distribution over its entire
 | Parameter | How It Works | Best When |
 | :--- | :--- | :--- |
 | **Top-K (`K`)** | Keeps only the fixed top `K` most likely tokens at every step | You want a strict upper bound on candidate vocabulary size |
-| **Top-p (`p`)** | Keeps the smallest dynamic set of top tokens whose cumulative probability `≥ p` | Prompt certainty varies—narrowing choices on factual prompts and widening them on open-ended tasks |
+| **Top-p (`p`)** | Keeps the smallest dynamic set of top tokens whose cumulative probability `≥ p` | Prompt certainty varies, narrowing choices on factual prompts and widening them on open-ended tasks |
 
 ### Video Breakdown
 
-* **0:00** — What is Top-K Sampling?
-* **2:10** — What is Top-p (Nucleus) Sampling?
-* **4:42** — Comparing Top-p and Top-K Sampling with practical examples and selection tips
+* **0:00** - What is Top-K Sampling?
+* **2:10** - What is Top-p (Nucleus) Sampling?
+* **4:42** - Comparing Top-p and Top-K Sampling with practical examples and selection tips
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=_3DWwb96exY){:target="_blank"}

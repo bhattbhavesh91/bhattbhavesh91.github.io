@@ -3,10 +3,10 @@ title: "Fine-Tune Gemma 4 on NVIDIA DGX Spark | Complete Step-by-Step Guide"
 date: 2026-06-16 13:00:31
 categories: [generative-ai]
 tags: [NVIDIA DGX Spark, Gemma 4, fine-tuning, Hugging Face, PyTorch, CUDA, local LLM, NL2Shell]
-description: Complete step-by-step guide to fine-tuning Google's Gemma 4 model locally on NVIDIA DGX Spark—from dataset formatting and training to adapter inference and Natural Language to Shell (NL2Shell) workflows.
+description: Complete step-by-step guide to fine-tuning Google's Gemma 4 model locally on NVIDIA DGX Spark, from dataset formatting and training to adapter inference and Natural Language to Shell (NL2Shell) workflows.
 ---
 
-**TL;DR:** Walk through fine-tuning **Google's Gemma 4** locally on **NVIDIA DGX Spark** using **PyTorch**, **Hugging Face**, and the **NVIDIA AI Stack**—covering dataset preparation, adapter training, base vs. fine-tuned inference comparison, and **Natural Language to Shell (NL2Shell)** automation.
+**TL;DR:** Walk through fine-tuning **Google's Gemma 4** locally on **NVIDIA DGX Spark** using **PyTorch**, **Hugging Face**, and the **NVIDIA AI Stack**, covering dataset preparation, adapter training, base vs. fine-tuned inference comparison, and **Natural Language to Shell (NL2Shell)** automation.
 
 ---
 
@@ -29,7 +29,7 @@ Once your **NVIDIA DGX Spark** is configured, the next step beyond running base-
 
 ### Why Natural Language to Shell (NL2Shell)?
 
-Converting plain English instructions into shell commands is a concrete way to test whether fine-tuning improved task adherence, formatting accuracy, and practical developer utility—while keeping all training data and weights local on your DGX Spark.
+Converting plain English instructions into shell commands is a concrete way to test whether fine-tuning improved task adherence, formatting accuracy, and practical developer utility, while keeping all training data and weights local on your DGX Spark.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=cKbZLIA2t-4){:target="_blank"}

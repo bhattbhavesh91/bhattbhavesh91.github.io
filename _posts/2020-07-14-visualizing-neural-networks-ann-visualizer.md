@@ -6,7 +6,7 @@ tags: [ANN Visualizer, Keras, TensorFlow, neural networks, visualization, Python
 description: "Generate clean architecture diagrams of TensorFlow/Keras neural networks automatically in Python using ann-visualizer."
 ---
 
-**TL;DR:** **ANN Visualizer (`ann-visualizer`)** renders clean node-and-edge diagrams of **TensorFlow / Keras** `Sequential` neural networks in just a couple of lines of Python—great for teaching and presentations.
+**TL;DR:** **ANN Visualizer (`ann-visualizer`)** renders clean node-and-edge diagrams of **TensorFlow / Keras** `Sequential` neural networks in just a couple of lines of Python, great for teaching and presentations.
 
 * **Companion Repo:** [bhattbhavesh91/visualize-neural-network on GitHub](https://github.com/bhattbhavesh91/visualize-neural-network){:target="_blank"}
 * **Upstream Library:** [Prodicode/ann-visualizer on GitHub](https://github.com/Prodicode/ann-visualizer){:target="_blank"}

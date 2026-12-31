@@ -3,10 +3,10 @@ title: "NVIDIA DGX Spark Unboxing: The Future of AI on Your Desk"
 date: 2026-04-29 12:30:56
 categories: [generative-ai]
 tags: [NVIDIA DGX Spark, Grace Blackwell, GB10, Local LLM, AI Hardware, ConnectX-7, NVFP4, NemoClaw]
-description: Unboxing the NVIDIA DGX Spark personal AI supercomputer—exploring its 1.2 kg form factor, GB10 Grace Blackwell Superchip, 128GB unified memory, ConnectX-7 clustering, and first local LLM load.
+description: Unboxing the NVIDIA DGX Spark personal AI supercomputer, exploring its 1.2 kg form factor, GB10 Grace Blackwell Superchip, 128GB unified memory, ConnectX-7 clustering, and first local LLM load.
 ---
 
-**TL;DR:** An unboxing and first-look hardware breakdown of the **NVIDIA DGX Spark**—a **1.2 kg** personal AI supercomputer built on the **Grace Blackwell GB10 Superchip** delivering **1 petaFLOP** of AI compute, **128GB unified LPDDR5x memory**, **NVFP4** support, and **ConnectX-7** clustering for local models up to 200B parameters (or 405B dual-node).
+**TL;DR:** An unboxing and first-look hardware breakdown of the **NVIDIA DGX Spark**, a **1.2 kg** personal AI supercomputer built on the **Grace Blackwell GB10 Superchip** delivering **1 petaFLOP** of AI compute, **128GB unified LPDDR5x memory**, **NVFP4** support, and **ConnectX-7** clustering for local models up to 200B parameters (or 405B dual-node).
 
 ---
 

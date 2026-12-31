@@ -3,7 +3,7 @@ title: "NVIDIA Jarvis: Introductory Tutorial to Conversational AI"
 date: 2021-02-25 00:00:00
 categories: [generative-ai]
 tags: [NVIDIA Jarvis, conversational AI, ASR, TTS, NLP, GPU]
-description: "An introduction to NVIDIA Jarvis—a GPU-accelerated application framework for real-time speech recognition, translation, entity recognition, and conversational AI."
+description: "An introduction to NVIDIA Jarvis, a GPU-accelerated application framework for real-time speech recognition, translation, entity recognition, and conversational AI."
 ---
 
 **TL;DR:** **NVIDIA Jarvis** (later evolved into NVIDIA Riva) is a GPU-accelerated multimodal conversational AI framework built for low-latency **ASR, TTS, translation, entity recognition, and virtual assistants**.

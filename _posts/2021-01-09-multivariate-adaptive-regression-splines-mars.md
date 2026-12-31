@@ -6,7 +6,7 @@ tags: [MARS, Multivariate Adaptive Regression Splines, regression, non-linear, P
 description: "Model complex non-linear relationships using piecewise linear basis functions with Multivariate Adaptive Regression Splines (MARS) in Python."
 ---
 
-**TL;DR:** **Multivariate Adaptive Regression Splines (MARS)** models non-linear regression surfaces by combining simple piecewise linear hinge functions automatically—offering strong accuracy alongside clear interpretability.
+**TL;DR:** **Multivariate Adaptive Regression Splines (MARS)** models non-linear regression surfaces by combining simple piecewise linear hinge functions automatically, offering strong accuracy alongside clear interpretability.
 
 * **Companion Repo:** [bhattbhavesh91/multivariate-adaptive-regression-splines-demo on GitHub](https://github.com/bhattbhavesh91/multivariate-adaptive-regression-splines-demo){:target="_blank"}
 

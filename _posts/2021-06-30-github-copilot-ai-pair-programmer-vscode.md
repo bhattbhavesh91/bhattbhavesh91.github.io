@@ -3,7 +3,7 @@ title: "GitHub Copilot: AI Pair Programmer for VS Code Powered by OpenAI Codex"
 date: 2021-06-30 00:00:00
 categories: [developer-tools]
 tags: [GitHub Copilot, OpenAI Codex, VS Code, AI coding assistant, Python]
-description: "First look at GitHub Copilot in Visual Studio Code—how OpenAI Codex turns comments and function signatures into real-time Python code suggestions."
+description: "First look at GitHub Copilot in Visual Studio Code, how OpenAI Codex turns comments and function signatures into real-time Python code suggestions."
 ---
 
 **TL;DR:** An early hands-on walkthrough of **GitHub Copilot** (powered by **OpenAI Codex**) inside **VS Code**, generating full Python functions and boilerplate directly from comments and surrounding code context.

@@ -12,7 +12,7 @@ description: "Build deep learning classification models automatically on tabular
 
 ---
 
-**AutoKeras** makes deep learning AutoML approachable using the same `fit`/`evaluate`/`predict` workflow familiar from `scikit-learn` and Keras—automatically tuning preprocessing, layer sizes, and dropout rates.
+**AutoKeras** makes deep learning AutoML approachable using the same `fit`/`evaluate`/`predict` workflow familiar from `scikit-learn` and Keras, automatically tuning preprocessing, layer sizes, and dropout rates.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=Fq7COZF2268){:target="_blank"}

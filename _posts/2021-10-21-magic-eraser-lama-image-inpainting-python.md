@@ -3,7 +3,7 @@ title: "Image Inpainting Like Google Photos Magic Eraser using LaMa Deep Learnin
 date: 2021-10-21 00:00:00
 categories: [computer-vision]
 tags: [LaMa, image inpainting, Magic Eraser, computer vision, deep learning, Python]
-description: "Remove unwanted objects from photos using LaMa (Resolution-robust Large Mask Inpainting with Fourier Convolutions) in Python—the technique behind Magic Eraser workflows."
+description: "Remove unwanted objects from photos using LaMa (Resolution-robust Large Mask Inpainting with Fourier Convolutions) in Python, the technique behind Magic Eraser workflows."
 ---
 
 **TL;DR:** Replicate **Google Photos Magic Eraser** object removal in Python using **LaMa** (*Resolution-robust Large Mask Inpainting with Fourier Convolutions*) to seamlessly fill masked regions in images.

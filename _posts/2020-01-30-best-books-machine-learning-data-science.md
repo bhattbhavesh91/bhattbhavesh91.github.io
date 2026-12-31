@@ -3,7 +3,7 @@ title: "Best Books for Machine Learning & Data Science"
 date: 2020-01-30 00:00:00
 categories: [data-science]
 tags: [machine learning books, statistics, ESLR, data science, reading list]
-description: "Two foundational books—Business Statistics by Ken Black and The Elements of Statistical Learning—that anchored my transition into Data Science and ML."
+description: "Two foundational books, Business Statistics by Ken Black and The Elements of Statistical Learning, that anchored my transition into Data Science and ML."
 ---
 
 **TL;DR:** Two cornerstone textbooks for building lasting Data Science & ML foundations: **Business Statistics** by Ken Black (for applied probability and statistical inference) and **The Elements of Statistical Learning** by Hastie, Tibshirani, and Friedman (for rigorous ML theory).

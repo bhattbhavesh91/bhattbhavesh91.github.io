@@ -6,7 +6,7 @@ tags: [coding interviews, DSA, ByteByteGo, software engineering, AI engineer int
 description: An honest review of Coding Interview Patterns by ByteByteGo and why pattern recognition beats memorizing hundreds of LeetCode problems for 2026 technical interviews.
 ---
 
-**TL;DR:** Instead of memorizing hundreds of isolated LeetCode problems, **Coding Interview Patterns: Nail Your Next Coding Interview** by **ByteByteGo** focuses on reusable problem-solving patterns—making interview prep faster and more practical for Software, Senior, Lead, and AI Engineer candidates.
+**TL;DR:** Instead of memorizing hundreds of isolated LeetCode problems, **Coding Interview Patterns: Nail Your Next Coding Interview** by **ByteByteGo** focuses on reusable problem-solving patterns, making interview prep faster and more practical for Software, Senior, Lead, and AI Engineer candidates.
 
 ---
 

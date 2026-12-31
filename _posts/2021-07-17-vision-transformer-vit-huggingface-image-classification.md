@@ -6,7 +6,7 @@ tags: [Vision Transformer, ViT, Hugging Face, image classification, transformers
 description: "Classify images using Hugging Face's pretrained Vision Transformer (ViT) model trained on ImageNet-21k and fine-tuned on ImageNet-2012 in Python."
 ---
 
-**TL;DR:** Load and run **Hugging Face's Vision Transformer (`ViT`)**—pretrained on ImageNet-21k (`224x224`) and fine-tuned on ImageNet-2012—for image classification in Python without convolutional backbones.
+**TL;DR:** Load and run **Hugging Face's Vision Transformer (`ViT`)**, pretrained on ImageNet-21k (`224x224`) and fine-tuned on ImageNet-2012, for image classification in Python without convolutional backbones.
 
 * **Companion Notebook:** [hugging-face-vit-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/hugging-face-vision-transformer-tutorial/blob/main/hugging-face-vit-notebook.ipynb){:target="_blank"}
 

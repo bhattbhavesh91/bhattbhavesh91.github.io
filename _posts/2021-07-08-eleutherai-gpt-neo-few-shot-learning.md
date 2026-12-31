@@ -6,7 +6,7 @@ tags: [GPT-Neo, EleutherAI, few-shot learning, open-source LLM, Hugging Face, Py
 description: "Run few-shot prompting experiments in Python using EleutherAI's open-source GPT-Neo transformer models."
 ---
 
-**TL;DR:** **EleutherAI's GPT-Neo** provides open-weights GPT-style causal language models usable via Hugging Face—demonstrated here on few-shot learning prompts in Python.
+**TL;DR:** **EleutherAI's GPT-Neo** provides open-weights GPT-style causal language models usable via Hugging Face, demonstrated here on few-shot learning prompts in Python.
 
 * **Companion Notebook:** [few-shot-learning-gpt-neo-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/few-shot-learning-using-gpt-neo/blob/main/few-shot-learning-gpt-neo-notebook.ipynb){:target="_blank"}
 

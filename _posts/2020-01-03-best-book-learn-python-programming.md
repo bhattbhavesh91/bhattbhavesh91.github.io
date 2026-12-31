@@ -6,7 +6,7 @@ tags: [Python Tricks, Dan Bader, Python book, Python programming, beginners]
 description: "Why 'Python Tricks: A Buffet of Awesome Python Features' by Dan Bader is one of the best books for writing cleaner, more Pythonic code."
 ---
 
-**TL;DR:** **Python Tricks: A Buffet of Awesome Python Features** by **Dan Bader** breaks down Pythonic idioms—context managers, decorators, comprehensions, data structures, and clean patterns—into bite-sized, memorable lessons.
+**TL;DR:** **Python Tricks: A Buffet of Awesome Python Features** by **Dan Bader** breaks down Pythonic idioms, context managers, decorators, comprehensions, data structures, and clean patterns, into bite-sized, memorable lessons.
 
 ---
 

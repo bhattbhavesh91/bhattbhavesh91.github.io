@@ -6,7 +6,7 @@ tags: [dtreeviz, decision trees, model interpretability, scikit-learn, XGBoost, 
 description: "Visualize decision trees and 1D/2D classifier feature spaces cleanly across scikit-learn, XGBoost, Spark MLlib, and LightGBM using dtreeviz in Python."
 ---
 
-**TL;DR:** **dtreeviz** turns dry tree diagrams into rich visual explanations—showing node feature distributions, split thresholds, and 1D/2D decision boundaries for **scikit-learn**, **XGBoost**, **LightGBM**, and **Spark MLlib** models.
+**TL;DR:** **dtreeviz** turns dry tree diagrams into rich visual explanations, showing node feature distributions, split thresholds, and 1D/2D decision boundaries for **scikit-learn**, **XGBoost**, **LightGBM**, and **Spark MLlib** models.
 
 * **Companion Notebook:** [dtreeviz-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/dtreeviz-tutorial/blob/main/dtreeviz-notebook.ipynb){:target="_blank"}
 

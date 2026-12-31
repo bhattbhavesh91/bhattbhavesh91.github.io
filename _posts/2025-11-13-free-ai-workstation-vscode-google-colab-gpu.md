@@ -6,7 +6,7 @@ tags: [VS Code, Google Colab, free GPU, Gemma, LLM, AI workstation, developer to
 description: Turn Visual Studio Code into a free cloud-powered AI workstation using the Google Colab extension for VS Code to run Gemma and other open-weight LLMs on Colab GPU/TPU runtimes.
 ---
 
-**TL;DR:** Using the **Google Colab extension for Visual Studio Code**, you can connect your local **VS Code** editor directly to Colab's **free cloud GPU and TPU runtimes**—letting you run open-weight LLMs like **Gemma**, execute Python notebooks, and fine-tune models without buying local GPU hardware.
+**TL;DR:** Using the **Google Colab extension for Visual Studio Code**, you can connect your local **VS Code** editor directly to Colab's **free cloud GPU and TPU runtimes**, letting you run open-weight LLMs like **Gemma**, execute Python notebooks, and fine-tune models without buying local GPU hardware.
 
 ---
 

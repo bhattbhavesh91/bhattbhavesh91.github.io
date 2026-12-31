@@ -3,10 +3,10 @@ title: "Running LLMs Offline on Your Phone with Google AI Edge Gallery & Gemma 4
 date: 2026-05-08 13:00:00
 categories: [generative-ai]
 tags: [Google AI, Gemma 4, Gemma 3, Edge AI, Offline AI, Google AI Edge Gallery, FunctionGemma, NPU]
-description: Test running Gemma 3 and Gemma 4 completely offline on a smartphone NPU using Google AI Edge Gallery—including Thinking Mode, Mobile Actions (FunctionGemma), and multimodal tasks.
+description: Test running Gemma 3 and Gemma 4 completely offline on a smartphone NPU using Google AI Edge Gallery, including Thinking Mode, Mobile Actions (FunctionGemma), and multimodal tasks.
 ---
 
-**TL;DR:** With **Google AI Edge Gallery**, you can run open-weight **Gemma 3** and **Gemma 4** models **100% offline** directly on your phone's NPU—enabling **Thinking Mode** reasoning, **Mobile Actions** (**FunctionGemma**), offline agent skills (like Wikipedia grounding), and multimodal **Ask Image** & **Audio Scribe** with zero internet connectivity.
+**TL;DR:** With **Google AI Edge Gallery**, you can run open-weight **Gemma 3** and **Gemma 4** models **100% offline** directly on your phone's NPU, enabling **Thinking Mode** reasoning, **Mobile Actions** (**FunctionGemma**), offline agent skills (like Wikipedia grounding), and multimodal **Ask Image** & **Audio Scribe** with zero internet connectivity.
 
 ---
 

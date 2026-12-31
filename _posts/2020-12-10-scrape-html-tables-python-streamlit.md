@@ -6,7 +6,7 @@ tags: [web scraping, HTML tables, Streamlit, pandas, Google Colab, Python]
 description: "Build a one-click web app to extract HTML tables from any URL using Python, pandas, Streamlit, and Google Colab."
 ---
 
-**TL;DR:** Extract HTML tables from any webpage with a single click using **Python**, **Streamlit**, and **Google Colab**—converting web tables straight into DataFrames and downloadable CSVs.
+**TL;DR:** Extract HTML tables from any webpage with a single click using **Python**, **Streamlit**, and **Google Colab**, converting web tables straight into DataFrames and downloadable CSVs.
 
 * **Companion Repo:** [bhattbhavesh91/html-scrapper-streamlit-google-colab on GitHub](https://github.com/bhattbhavesh91/html-scrapper-streamlit-google-colab){:target="_blank"}
 

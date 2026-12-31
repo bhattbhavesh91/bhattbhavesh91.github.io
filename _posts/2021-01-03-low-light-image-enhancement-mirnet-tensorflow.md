@@ -13,7 +13,7 @@ description: "Enhance dark, noisy photographs in Python using the MIRNet deep le
 
 ---
 
-Simply scaling pixel brightness amplifies sensor noise in low-light photography. **MIRNet** preserves fine spatial detail while restoring natural color and exposure—and exports cleanly to **TensorFlow Lite** for edge deployment.
+Simply scaling pixel brightness amplifies sensor noise in low-light photography. **MIRNet** preserves fine spatial detail while restoring natural color and exposure, and exports cleanly to **TensorFlow Lite** for edge deployment.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=b5Uz_c0JLMs){:target="_blank"}

@@ -6,13 +6,13 @@ tags: [zero-shot classification, Hugging Face, NLI, BART, transformers, NLP, Pyt
 description: "Classify text into arbitrary custom labels without labeled training data using Hugging Face's zero-shot-classification pipeline in Python."
 ---
 
-**TL;DR:** Use Hugging Face `transformers`' **`pipeline("zero-shot-classification")`** in Python to classify text into any candidate labels on the fly—no task-specific training data required.
+**TL;DR:** Use Hugging Face `transformers`' **`pipeline("zero-shot-classification")`** in Python to classify text into any candidate labels on the fly, no task-specific training data required.
 
 * **Companion Notebook:** [zero-shot-classification-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/zero-shot-huggingface-demo/blob/main/zero-shot-classification-notebook.ipynb){:target="_blank"}
 
 ---
 
-Zero-shot classification frames text categorization as Natural Language Inference (NLI), scoring whether a premise entails each candidate label hypothesis—making it ideal when labeled datasets don't exist yet.
+Zero-shot classification frames text categorization as Natural Language Inference (NLI), scoring whether a premise entails each candidate label hypothesis, making it ideal when labeled datasets don't exist yet.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=J6D-S9gfgwk){:target="_blank"}

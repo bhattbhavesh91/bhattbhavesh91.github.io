@@ -3,7 +3,7 @@ title: "Tanh vs. Sigmoid Activation Functions in Neural Networks"
 date: 2020-06-30 00:00:00
 categories: [deep-learning]
 tags: [tanh, sigmoid, activation functions, deep learning, neural networks, Python]
-description: "Compare Tanh and Sigmoid activation functions—why Tanh's zero-centered (-1, 1) output and steeper gradient often converge faster than Sigmoid's (0, 1)."
+description: "Compare Tanh and Sigmoid activation functions, why Tanh's zero-centered (-1, 1) output and steeper gradient often converge faster than Sigmoid's (0, 1)."
 ---
 
 **TL;DR:** **`tanh(x)`** outputs **zero-centered** values in `(-1, 1)` with a steeper maximum derivative (`1.0` vs. `0.25` for `sigmoid`), avoiding strictly positive-only activations that cause zig-zagging weight updates in hidden layers.

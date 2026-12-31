@@ -6,7 +6,7 @@ tags: [Google Gemma, text-to-SQL, fine-tuning, open-source LLM, SQL, Python]
 description: "Fine-tune Google's lightweight open-weight Gemma model to translate natural-language questions into accurate SQL queries."
 ---
 
-**TL;DR:** Learn how to **fine-tune Google Gemma**—a lightweight, open-weight LLM family—to convert natural-language questions into **SQL queries** tailored to your schema and domain terminology.
+**TL;DR:** Learn how to **fine-tune Google Gemma**, a lightweight, open-weight LLM family, to convert natural-language questions into **SQL queries** tailored to your schema and domain terminology.
 
 * **Companion Repo:** [bhattbhavesh91/google-gemma-finetuning-n2sql on GitHub](https://github.com/bhattbhavesh91/google-gemma-finetuning-n2sql){:target="_blank"}
 

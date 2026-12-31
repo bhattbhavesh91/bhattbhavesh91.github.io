@@ -6,7 +6,7 @@ tags: [PDF extraction, RAG, GradientAI, document parsing, Python, LLM]
 description: "How to extract clean text, formatting, and table structures from complex PDFs in Python using Gradient's PDF Extraction API for downstream RAG pipelines."
 ---
 
-**TL;DR:** **Gradient's PDF Extraction API** solves one of the hardest parts of RAG—accurately parsing text, layout formatting, and embedded tables out of messy PDF documents via a simple Python API.
+**TL;DR:** **Gradient's PDF Extraction API** solves one of the hardest parts of RAG, accurately parsing text, layout formatting, and embedded tables out of messy PDF documents via a simple Python API.
 
 * **Companion Notebook:** [gradient-pdf-api-example.ipynb on GitHub](https://github.com/bhattbhavesh91/gradient-rag/blob/main/gradient-pdf-api-example.ipynb){:target="_blank"}
 

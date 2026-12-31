@@ -6,7 +6,7 @@ tags: [OpenAI DALL-E, text-to-image, GPT-3, multimodal AI, generative AI]
 description: "First look at OpenAI's original 12-billion-parameter DALL-E model and its zero-shot text-to-image generation capabilities."
 ---
 
-**TL;DR:** An early look at **OpenAI's DALL-E**—a 12-billion-parameter version of GPT-3 trained on text–image pairs to synthesize original images zero-shot from natural-language descriptions.
+**TL;DR:** An early look at **OpenAI's DALL-E**, a 12-billion-parameter version of GPT-3 trained on text–image pairs to synthesize original images zero-shot from natural-language descriptions.
 
 ---
 

@@ -18,7 +18,7 @@ Standard correlation coefficients only capture restricted types of dependence:
 * **Pearson Correlation Coefficient (`r`):** Measures only **linear** relationships and is sensitive to outliers.
 * **Spearman's `ρ` and Kendall's `τ`:** Measure **monotonic** relationships (always increasing or always decreasing).
 
-When two variables share a strong non-monotonic functional pattern—such as `Y = X²`, `Y = sin(X)`, or a circular/oscillatory relationship—Pearson, Spearman, and Kendall often return values close to `0`, falsely suggesting independence.
+When two variables share a strong non-monotonic functional pattern, such as `Y = X²`, `Y = sin(X)`, or a circular/oscillatory relationship, Pearson, Spearman, and Kendall often return values close to `0`, falsely suggesting independence.
 
 ## How Chatterjee's Correlation Coefficient Works
 

@@ -6,7 +6,7 @@ tags: [ktrain, BERT, sentiment analysis, TensorFlow, Keras, NLP, Python]
 description: "Fine-tune a BERT model on product review sentiment data with minimal boilerplate using the ktrain wrapper for TensorFlow Keras in Python."
 ---
 
-**TL;DR:** Use **`ktrain`**—a lightweight low-code wrapper over **TensorFlow Keras**—to fine-tune a **BERT** transformer model on product review data for sentiment analysis in just a few lines of Python.
+**TL;DR:** Use **`ktrain`**, a lightweight low-code wrapper over **TensorFlow Keras**, to fine-tune a **BERT** transformer model on product review data for sentiment analysis in just a few lines of Python.
 
 * **Companion Notebook:** [ktrain-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/ktrain-tutorial/blob/main/ktrain-notebook.ipynb){:target="_blank"}
 

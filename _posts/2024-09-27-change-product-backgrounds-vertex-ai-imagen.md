@@ -6,7 +6,7 @@ tags: [Google Vertex AI, Imagen, image editing, product photography, generative 
 description: "Step-by-step tutorial on using Google Vertex AI and the Imagen model to replace and customize product image backgrounds with simple text prompts."
 ---
 
-**TL;DR:** Using **Google Vertex AI** and the **Imagen** model in Python, you can automatically swap and style product photo backgrounds via natural-language prompts—ideal for e-commerce catalogs and marketing creatives.
+**TL;DR:** Using **Google Vertex AI** and the **Imagen** model in Python, you can automatically swap and style product photo backgrounds via natural-language prompts, ideal for e-commerce catalogs and marketing creatives.
 
 * **Companion Notebook:** [background-change-imagegen-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/image-background-change-vertex-imagegen/blob/main/background-change-imagegen-notebook.ipynb){:target="_blank"}
 

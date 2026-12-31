@@ -6,7 +6,7 @@ tags: [TPOT, AutoML, genetic programming, scikit-learn, Python]
 description: "Optimize end-to-end scikit-learn feature engineering and model pipelines automatically using genetic programming with TPOT in Python."
 ---
 
-**TL;DR:** **TPOT** (*Tree-based Pipeline Optimization Tool*) uses **genetic programming** to evolve feature preprocessors, feature selectors, and scikit-learn estimators—and exports the winning pipeline as clean Python code.
+**TL;DR:** **TPOT** (*Tree-based Pipeline Optimization Tool*) uses **genetic programming** to evolve feature preprocessors, feature selectors, and scikit-learn estimators, and exports the winning pipeline as clean Python code.
 
 * **Companion Repo:** [bhattbhavesh91/tpot-tutorial on GitHub](https://github.com/bhattbhavesh91/tpot-tutorial){:target="_blank"}
 

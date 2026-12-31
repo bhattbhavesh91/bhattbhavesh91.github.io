@@ -6,7 +6,7 @@ tags: [Lazy Predict, AutoML, scikit-learn, classification, regression, Python]
 description: "Train and compare dozens of baseline classification and regression models in minutes using Python's lazypredict library."
 ---
 
-**TL;DR:** **Lazy Predict (`lazypredict`)** fits dozens of standard `scikit-learn` classification or regression models on your dataset with default parameters in one call—giving you an instant baseline leaderboard before tuning.
+**TL;DR:** **Lazy Predict (`lazypredict`)** fits dozens of standard `scikit-learn` classification or regression models on your dataset with default parameters in one call, giving you an instant baseline leaderboard before tuning.
 
 * **Companion Repo:** [bhattbhavesh91/lazy-predict-demo on GitHub](https://github.com/bhattbhavesh91/lazy-predict-demo){:target="_blank"}
 * **Upstream Library:** [shankarpandala/lazypredict on GitHub](https://github.com/shankarpandala/lazypredict){:target="_blank"}

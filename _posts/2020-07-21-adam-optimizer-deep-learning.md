@@ -6,7 +6,7 @@ tags: [Adam optimizer, optimization, Momentum, RMSProp, gradient descent, deep l
 description: "Understand how the Adam optimizer combines Momentum and RMSProp adaptive learning rates for fast, stable neural network training."
 ---
 
-**TL;DR:** **Adam** (*Adaptive Moment Estimation*) combines **Momentum** (exponentially decaying average of past gradients) with **RMSProp** (exponentially decaying average of squared gradients) plus bias correction—making it the go-to default optimizer in deep learning.
+**TL;DR:** **Adam** (*Adaptive Moment Estimation*) combines **Momentum** (exponentially decaying average of past gradients) with **RMSProp** (exponentially decaying average of squared gradients) plus bias correction, making it the go-to default optimizer in deep learning.
 
 ---
 

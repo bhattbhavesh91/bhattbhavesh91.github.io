@@ -3,7 +3,7 @@ title: "Facebook TransCoder: Translate Code Between Python, C++ & Java"
 date: 2020-08-07 00:00:00
 categories: [nlp]
 tags: [TransCoder, code translation, Facebook AI, transformers, Python, C++, Java]
-description: "Explore Facebook AI's TransCoder—an unsupervised neural transcompiler that translates functions between Python, C++, and Java."
+description: "Explore Facebook AI's TransCoder, an unsupervised neural transcompiler that translates functions between Python, C++, and Java."
 ---
 
 **TL;DR:** **Facebook's TransCoder** is a self-supervised neural transcompiler trained on large open-source code repositories to translate functions across **Python, C++, and Java** without paired parallel training examples.

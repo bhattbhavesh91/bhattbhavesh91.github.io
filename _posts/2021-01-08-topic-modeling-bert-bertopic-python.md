@@ -13,7 +13,7 @@ description: "Build clean, interpretable topic models over text corpora using tr
 
 ---
 
-**BERTopic** pairs dense transformer embeddings with density clustering and `c-TF-IDF` keyword extraction—producing far cleaner, easier-to-interpret topics than traditional bag-of-words LDA on short and noisy texts.
+**BERTopic** pairs dense transformer embeddings with density clustering and `c-TF-IDF` keyword extraction, producing far cleaner, easier-to-interpret topics than traditional bag-of-words LDA on short and noisy texts.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=28r4oFCh_1g){:target="_blank"}

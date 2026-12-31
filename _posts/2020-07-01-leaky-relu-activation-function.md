@@ -12,7 +12,7 @@ description: "How Leaky ReLU solves the 'dying ReLU' problem by allowing a small
 
 ---
 
-Standard ReLU outputs `0` (with zero gradient) for all negative inputs—so if a neuron's weights shift negative across all samples, it can permanently stop learning. **Leaky ReLU** keeps gradients flowing across the negative region.
+Standard ReLU outputs `0` (with zero gradient) for all negative inputs, so if a neuron's weights shift negative across all samples, it can permanently stop learning. **Leaky ReLU** keeps gradients flowing across the negative region.
 
 ## To view the video
 * [Click here](https://www.youtube.com/watch?v=sNDJrzK1H0A){:target="_blank"}

@@ -3,7 +3,7 @@ title: "Getting Started with cuDF: GPU DataFrame Library (NVIDIA RAPIDS)"
 date: 2022-04-08 00:00:00
 categories: [data-science]
 tags: [RAPIDS cuDF, Apache Arrow, GPU DataFrame, pandas, NVIDIA, Python]
-description: "An introduction to NVIDIA RAPIDS cuDF—a pandas-like Python DataFrame library built on Apache Arrow for GPU-accelerated data manipulation."
+description: "An introduction to NVIDIA RAPIDS cuDF, a pandas-like Python DataFrame library built on Apache Arrow for GPU-accelerated data manipulation."
 ---
 
 **TL;DR:** **RAPIDS cuDF** is a Python GPU DataFrame library built on the **Apache Arrow** columnar memory format, giving pandas users a familiar API to load, join, aggregate, and filter huge datasets on NVIDIA GPUs.

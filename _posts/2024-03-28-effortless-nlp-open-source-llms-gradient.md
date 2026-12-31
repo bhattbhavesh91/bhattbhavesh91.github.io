@@ -6,13 +6,13 @@ tags: [NLP, open-source LLM, sentiment analysis, NER, summarization, GradientAI,
 description: "Build Sentiment Analysis, Named Entity Extraction, and Text Summarization pipelines in minutes using Gradient Accelerator Blocks and open-source LLMs in Python."
 ---
 
-**TL;DR:** **Gradient Accelerator Blocks** provide pre-built open-source LLM blocks in Python for **sentiment analysis**, **named entity extraction (NER)**, and **text summarization**—letting you ship common NLP tasks without training or hosting models yourself.
+**TL;DR:** **Gradient Accelerator Blocks** provide pre-built open-source LLM blocks in Python for **sentiment analysis**, **named entity extraction (NER)**, and **text summarization**, letting you ship common NLP tasks without training or hosting models yourself.
 
 * **Companion Notebook:** [gradient-blocks-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/sentiment-analysis-ner-gradient/blob/main/gradient-blocks-notebook.ipynb){:target="_blank"}
 
 ---
 
-Common enterprise NLP tasks—sentiment classification, entity extraction, and summarization—often don't need custom fine-tuning from scratch. In this tutorial, we test **Gradient Accelerator Blocks** in Python to run all three tasks cleanly through a low-code SDK workflow.
+Common enterprise NLP tasks, sentiment classification, entity extraction, and summarization, often don't need custom fine-tuning from scratch. In this tutorial, we test **Gradient Accelerator Blocks** in Python to run all three tasks cleanly through a low-code SDK workflow.
 
 ### Tasks Covered
 

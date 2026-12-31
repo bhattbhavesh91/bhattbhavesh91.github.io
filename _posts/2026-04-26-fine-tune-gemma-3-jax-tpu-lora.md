@@ -3,10 +3,10 @@ title: "Stop Using GPUs for LLMs: Fine-Tune Gemma 3 with JAX on a TPU"
 date: 2026-04-26 10:30:35
 categories: [generative-ai]
 tags: [Gemma 3, JAX, TPU, LoRA, PEFT, Fine-Tuning, Google Colab, Kaggle]
-description: Step-by-step tutorial on fine-tuning Google's Gemma 3 model on a free Google Colab or Kaggle TPU using JAX and LoRA—with complete notebook code included.
+description: Step-by-step tutorial on fine-tuning Google's Gemma 3 model on a free Google Colab or Kaggle TPU using JAX and LoRA, with complete notebook code included.
 ---
 
-**TL;DR:** You can fine-tune **Google Gemma 3** on a **free TPU** (Colab TPU v2 or Kaggle TPU v3) in ~15 minutes using **JAX** and **LoRA (Low-Rank Adaptation)**—leveraging TPU Matrix Multiplication Units (MXUs) and XLA JIT compilation for up to 3x better performance per dollar without needing A100 GPUs.
+**TL;DR:** You can fine-tune **Google Gemma 3** on a **free TPU** (Colab TPU v2 or Kaggle TPU v3) in ~15 minutes using **JAX** and **LoRA (Low-Rank Adaptation)**, leveraging TPU Matrix Multiplication Units (MXUs) and XLA JIT compilation for up to 3x better performance per dollar without needing A100 GPUs.
 
 ---
 

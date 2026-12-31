@@ -6,7 +6,7 @@ tags: [Auto_TS, time series forecasting, ARIMA, Prophet, AutoML, Python]
 description: "Automatically train and compare ARIMA, SARIMAX, VAR, Prophet, and ML time-series forecasting models with a single line of Python using Auto_TS."
 ---
 
-**TL;DR:** **Auto_TS** automates time-series forecasting in Python—building and comparing **ARIMA, SARIMAX, VAR, Prophet**, and ML regression models across your dataset in a single function call.
+**TL;DR:** **Auto_TS** automates time-series forecasting in Python, building and comparing **ARIMA, SARIMAX, VAR, Prophet**, and ML regression models across your dataset in a single function call.
 
 * **Companion Repo:** [bhattbhavesh91/auto-ts-tutorial on GitHub](https://github.com/bhattbhavesh91/auto-ts-tutorial){:target="_blank"}
 * **Upstream Library:** [AutoViML/Auto_TS on GitHub](https://github.com/AutoViML/Auto_TS){:target="_blank"}

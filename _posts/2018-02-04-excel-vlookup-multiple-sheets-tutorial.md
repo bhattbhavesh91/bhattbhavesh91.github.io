@@ -6,7 +6,7 @@ tags: [Excel, VLOOKUP, spreadsheets, data lookup, analytics]
 description: "Learn how to use Excel's VLOOKUP function to pull matching values from another worksheet cleanly."
 ---
 
-**TL;DR:** A beginner-friendly walkthrough of **Excel `VLOOKUP`** across multiple worksheets—covering `lookup_value`, `table_array`, `col_index_num`, and exact-match (`FALSE`) lookups.
+**TL;DR:** A beginner-friendly walkthrough of **Excel `VLOOKUP`** across multiple worksheets, covering `lookup_value`, `table_array`, `col_index_num`, and exact-match (`FALSE`) lookups.
 
 * **Python Pandas Equivalent:** [Doing VLOOKUP in Python Pandas]({{ '/data-science/vlookup-pandas/' | relative_url }})
 

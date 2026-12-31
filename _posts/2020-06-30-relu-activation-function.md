@@ -3,7 +3,7 @@ title: "Rectified Linear Unit (ReLU) Activation Function Explained"
 date: 2020-06-30 00:00:00
 categories: [deep-learning]
 tags: [ReLU, activation function, deep learning, neural networks, Python]
-description: "Why ReLU (f(x) = max(0, x)) became the default hidden-layer activation in deep neural networks—computational simplicity, sparsity, and avoiding positive-region saturation."
+description: "Why ReLU (f(x) = max(0, x)) became the default hidden-layer activation in deep neural networks, computational simplicity, sparsity, and avoiding positive-region saturation."
 ---
 
 **TL;DR:** **ReLU (`f(x) = max(0, x)`)** replaced `sigmoid` and `tanh` in most hidden layers because it avoids gradient saturation for positive inputs, induces sparse activations, and requires only a cheap threshold check.

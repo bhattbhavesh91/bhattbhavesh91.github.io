@@ -6,7 +6,7 @@ tags: [Early Stopping, Keras, TensorFlow, overfitting, regularization, Python]
 description: "Use tf.keras.callbacks.EarlyStopping in Python to halt training automatically when validation loss stops improving and restore best weights."
 ---
 
-**TL;DR:** **Early Stopping (`tf.keras.callbacks.EarlyStopping`)** monitors validation metrics (`val_loss` / `val_accuracy`) and stops training once progress stalls for `patience` epochs—preventing overfitting without manually guessing the ideal epoch count.
+**TL;DR:** **Early Stopping (`tf.keras.callbacks.EarlyStopping`)** monitors validation metrics (`val_loss` / `val_accuracy`) and stops training once progress stalls for `patience` epochs, preventing overfitting without manually guessing the ideal epoch count.
 
 * **Companion Repo:** [bhattbhavesh91/early-stopping-demo on GitHub](https://github.com/bhattbhavesh91/early-stopping-demo){:target="_blank"}
 

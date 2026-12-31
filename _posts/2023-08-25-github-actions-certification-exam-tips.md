@@ -6,7 +6,7 @@ tags: [GitHub Actions, CI/CD, GitHub Certification, DevOps, workflows]
 description: "First-hand experience passing the GitHub Actions certification exam, breaking down the four exam domains and practical preparation tips."
 ---
 
-**TL;DR:** A practical breakdown of passing the **GitHub Actions Certification Exam**, covering the four core domains—authoring workflows, consuming workflows, building custom actions, and enterprise GitHub Actions management.
+**TL;DR:** A practical breakdown of passing the **GitHub Actions Certification Exam**, covering the four core domains, authoring workflows, consuming workflows, building custom actions, and enterprise GitHub Actions management.
 
 ---
 

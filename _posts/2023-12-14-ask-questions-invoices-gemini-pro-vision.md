@@ -6,7 +6,7 @@ tags: [Gemini Pro Vision, Google AI Studio, invoice extraction, multimodal AI, O
 description: "Use Google's Gemini Pro Vision in Google AI Studio and Python to extract line items and ask natural-language questions directly over invoice images."
 ---
 
-**TL;DR:** Skip rigid OCR templates—pass invoice images directly into **Google's Gemini Pro Vision** via **Google AI Studio** and Python to extract totals, vendor details, and line items conversationally.
+**TL;DR:** Skip rigid OCR templates, pass invoice images directly into **Google's Gemini Pro Vision** via **Google AI Studio** and Python to extract totals, vendor details, and line items conversationally.
 
 * **Companion Notebook:** [invoice-extraction-notebook.ipynb on GitHub](https://github.com/bhattbhavesh91/invoice-qna-google-gemini/blob/main/invoice-extraction-notebook.ipynb){:target="_blank"}
 

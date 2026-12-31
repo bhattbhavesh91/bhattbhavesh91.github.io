@@ -3,7 +3,7 @@ title: "Llama 3.1 405B Review Classifier in 5 Minutes using GitHub Models"
 date: 2024-08-06 06:33:00
 categories: [generative-ai]
 tags: [Llama 3.1, GitHub Models, NLP, text classification, LLM, Python]
-description: "Build a fast review classification script in Python using Meta's Llama 3.1 405B model hosted on GitHub Models—no local GPU cluster required."
+description: "Build a fast review classification script in Python using Meta's Llama 3.1 405B model hosted on GitHub Models, no local GPU cluster required."
 ---
 
 **TL;DR:** Build a Python review classifier in minutes using **Meta's Llama 3.1 405B** via **GitHub Models**, giving developers free playground experimentation and direct API integration with frontier open-weights LLMs.

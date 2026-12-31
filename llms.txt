@@ -5,7 +5,7 @@ sitemap: false
 ---
 # {{ site.title }}
 
-> Technical AI, Machine Learning, Generative AI, and Python blog by Bhavesh Bhatt — Lead AI Engineer in Bengaluru, Google Developer Expert in ML, and GitHub Star covering LLMs, RAG, agentic systems, local inference, data science, and Python.
+> Technical AI, Machine Learning, Generative AI, and Python blog by Bhavesh Bhatt, Lead AI Engineer in Bengaluru, Google Developer Expert in ML, and GitHub Star covering LLMs, RAG, agentic systems, local inference, data science, and Python.
 
 Base URL: {{ site.url }}/
 Last generated: {{ site.time | date: "%Y-%m-%d" }}

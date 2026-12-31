@@ -3,7 +3,7 @@ title: "Creating a Neural Network Without Code Using ENNUI"
 date: 2020-11-28 00:00:00
 categories: [deep-learning]
 tags: [ENNUI, no-code AI, neural networks, Keras, TensorFlow, visualization]
-description: "Build, train, and visualize neural networks interactively in your browser without writing code—and export the resulting model to Python using ENNUI."
+description: "Build, train, and visualize neural networks interactively in your browser without writing code, and export the resulting model to Python using ENNUI."
 ---
 
 **TL;DR:** **ENNUI** (*Elegant Neural Network User Interface*) lets you design neural network architectures visually via drag-and-drop, train in the browser, inspect metrics live, and export clean Python code.

@@ -3,10 +3,10 @@ title:  "Accuracy, Recall, Precision, F1 Score in Python from scratch"
 date:   2018-12-29 17:00:00
 categories: [machine-learning]
 tags: []
-description: "In this tutorial, learn how to implement classification evaluation metrics—Accuracy, Recall, Precision, and F1 Score—from scratch in Python using NumPy."
+description: "In this tutorial, learn how to implement classification evaluation metrics (Accuracy, Recall, Precision, and F1 Score) from scratch in Python using NumPy."
 ---
 
-In this tutorial, learn how to implement classification evaluation metrics—Accuracy, Recall, Precision, and F1 Score—from scratch in Python using NumPy.
+In this tutorial, learn how to implement classification evaluation metrics (Accuracy, Recall, Precision, and F1 Score) from scratch in Python using NumPy.
 
 
 ## To view the video

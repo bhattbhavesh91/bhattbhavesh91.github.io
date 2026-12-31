@@ -10,7 +10,7 @@ description: Connect your iPhone to a 120B parameter LLM running locally on NVID
 
 ---
 
-Running a 120-billion-parameter language model on a phone directly is impossible—but you can bridge desktop supercomputing with mobile convenience without exposing ports or sending data to cloud providers. In this guide, we connect **NVIDIA DGX Spark** to **LM Studio**, **LM Link**, and **Locally** on iOS.
+Running a 120-billion-parameter language model on a phone directly is impossible, but you can bridge desktop supercomputing with mobile convenience without exposing ports or sending data to cloud providers. In this guide, we connect **NVIDIA DGX Spark** to **LM Studio**, **LM Link**, and **Locally** on iOS.
 
 ### Tech Stack
 

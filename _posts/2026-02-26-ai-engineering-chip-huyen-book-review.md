@@ -6,7 +6,7 @@ tags: [AI Engineering, Chip Huyen, RAG, LLM evaluation, fine-tuning, foundation 
 description: "Review of Chip Huyen's AI Engineering: Building Applications with Foundation Models (O'Reilly), covering RAG, evaluation, prompt engineering, fine-tuning, and production AI systems."
 ---
 
-**TL;DR:** **AI Engineering: Building Applications with Foundation Models** by **Chip Huyen** (O'Reilly) bridges the gap between traditional ML engineering and modern LLM application engineering—covering **prompt engineering**, **RAG**, **model evaluation**, **fine-tuning**, **latency optimization**, and **production scaling**.
+**TL;DR:** **AI Engineering: Building Applications with Foundation Models** by **Chip Huyen** (O'Reilly) bridges the gap between traditional ML engineering and modern LLM application engineering, covering **prompt engineering**, **RAG**, **model evaluation**, **fine-tuning**, **latency optimization**, and **production scaling**.
 
 ---
 

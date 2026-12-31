@@ -6,7 +6,7 @@ tags: [Qdrant, vector database, embeddings, similarity search, RAG, Python]
 description: "Learn how vector databases store and search high-dimensional embeddings and walk through your first Qdrant vector search example in Python."
 ---
 
-**TL;DR:** An intuitive 10-minute guide to **vector databases**—how embeddings represent semantic meaning and how to spin up **Qdrant** in Python for fast similarity search in RAG and recommendation pipelines.
+**TL;DR:** An intuitive 10-minute guide to **vector databases**, how embeddings represent semantic meaning and how to spin up **Qdrant** in Python for fast similarity search in RAG and recommendation pipelines.
 
 * **Companion Notebook:** [qdrant-notebook-1.ipynb on GitHub](https://github.com/bhattbhavesh91/qdrant-tutorials/blob/main/qdrant-notebook-1.ipynb){:target="_blank"}
 

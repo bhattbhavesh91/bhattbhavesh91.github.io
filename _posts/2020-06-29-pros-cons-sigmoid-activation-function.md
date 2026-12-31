@@ -6,7 +6,7 @@ tags: [sigmoid, activation function, vanishing gradient, deep learning, Python]
 description: "Examine the strengths of the Sigmoid activation function for probability outputs alongside its drawbacks: vanishing gradients, non-zero-centered outputs, and exp() cost."
 ---
 
-**TL;DR:** The **Sigmoid** function (`1 / (1 + e⁻ˣ)`) maps values smoothly into `(0, 1)`—ideal for binary classification output layers—but struggles in deep hidden layers due to **vanishing gradients** (max derivative `0.25`) and **non-zero-centered** outputs.
+**TL;DR:** The **Sigmoid** function (`1 / (1 + e⁻ˣ)`) maps values smoothly into `(0, 1)`, ideal for binary classification output layers, but struggles in deep hidden layers due to **vanishing gradients** (max derivative `0.25`) and **non-zero-centered** outputs.
 
 * **Companion Repo:** [bhattbhavesh91/activiation-functions on GitHub](https://github.com/bhattbhavesh91/activiation-functions){:target="_blank"}
 

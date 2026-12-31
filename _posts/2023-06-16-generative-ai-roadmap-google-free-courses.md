@@ -6,7 +6,7 @@ tags: [Generative AI, Google Cloud Skills Boost, LLM, learning roadmap, free cou
 description: "Overview of Google Cloud's 10 free Generative AI short courses covering LLM fundamentals, Responsible AI, image generation, attention mechanisms, and Vertex AI."
 ---
 
-**TL;DR:** Google Cloud released a structured path of **10 free Generative AI short courses** on Cloud Skills Boost—spanning LLM fundamentals, attention mechanisms, encoder-decoder architectures, image generation, and Generative AI Studio.
+**TL;DR:** Google Cloud released a structured path of **10 free Generative AI short courses** on Cloud Skills Boost, spanning LLM fundamentals, attention mechanisms, encoder-decoder architectures, image generation, and Generative AI Studio.
 
 * **Course Link:** [Google Cloud Skills Boost Generative AI Learning Path](https://www.cloudskillsboost.google/course_templates/536){:target="_blank"}
 

@@ -6,7 +6,7 @@ tags: [RAG, GradientAI, LlamaIndex, MongoDB, Python, LLM]
 description: "Build a managed Retrieval-Augmented Generation (RAG) pipeline in Python in under 5 minutes using GradientAI's RAG Collection API powered by MongoDB and LlamaIndex."
 ---
 
-**TL;DR:** Using **GradientAI's RAG Collection API** (powered by **MongoDB** and **LlamaIndex**), you can stand up a managed Retrieval-Augmented Generation pipeline in Python in under five minutes—complete with built-in chunking, reranking, and retrieval strategies.
+**TL;DR:** Using **GradientAI's RAG Collection API** (powered by **MongoDB** and **LlamaIndex**), you can stand up a managed Retrieval-Augmented Generation pipeline in Python in under five minutes, complete with built-in chunking, reranking, and retrieval strategies.
 
 * **Companion Notebook:** [gradient-rag-collection-api.ipynb on GitHub](https://github.com/bhattbhavesh91/gradient-rag/blob/main/gradient-rag-collection-api.ipynb){:target="_blank"}
 

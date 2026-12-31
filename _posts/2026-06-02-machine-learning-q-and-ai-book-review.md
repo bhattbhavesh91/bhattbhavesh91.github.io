@@ -6,7 +6,7 @@ tags: [AI interviews, machine learning, deep learning, NLP, transformers, book r
 description: "A review of Machine Learning Q and AI: 30 Essential Questions and how its Q&A format accelerates preparation for AI Engineer, ML Engineer, and Data Scientist interviews."
 ---
 
-**TL;DR:** **Machine Learning Q and AI: 30 Essential Questions** uses a focused Q&A format across deep learning, NLP, transformers, and model evaluation—making it an efficient revision guide for **AI Engineer**, **ML Engineer**, and **Data Scientist** interviews.
+**TL;DR:** **Machine Learning Q and AI: 30 Essential Questions** uses a focused Q&A format across deep learning, NLP, transformers, and model evaluation, making it an efficient revision guide for **AI Engineer**, **ML Engineer**, and **Data Scientist** interviews.
 
 ---
 

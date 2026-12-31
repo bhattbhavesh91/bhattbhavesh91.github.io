@@ -6,7 +6,7 @@ tags: [Neo4j, graph database, Graph Data Science, Cypher, Python, AI]
 description: "An introduction to Neo4j's native graph database architecture and how Graph Data Science enhances ML pipelines and contextual AI."
 ---
 
-**TL;DR:** An overview of **Neo4j**—an ACID-compliant native graph database—and **Neo4j Graph Data Science**, showing how relationship structures boost ML accuracy and contextual AI applications.
+**TL;DR:** An overview of **Neo4j**, an ACID-compliant native graph database, and **Neo4j Graph Data Science**, showing how relationship structures boost ML accuracy and contextual AI applications.
 
 ---
 

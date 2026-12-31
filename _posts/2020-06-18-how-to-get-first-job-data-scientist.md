@@ -6,7 +6,7 @@ tags: [data science job, portfolio, networking, ML engineer, career advice]
 description: "Actionable guidance on building a project portfolio, networking effectively, and landing your first entry-level Data Scientist, ML Engineer, or Data Analyst role."
 ---
 
-**TL;DR:** Landing your first **Data Science** role comes down to proving applied competence—shipping original end-to-end projects on GitHub, communicating results clearly, and building genuine community connections rather than relying solely on cold applications.
+**TL;DR:** Landing your first **Data Science** role comes down to proving applied competence, shipping original end-to-end projects on GitHub, communicating results clearly, and building genuine community connections rather than relying solely on cold applications.
 
 ---
 

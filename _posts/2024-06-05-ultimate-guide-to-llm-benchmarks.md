@@ -3,7 +3,7 @@ title: "Ultimate Guide to LLM Benchmarks: MMLU, HellaSwag, MBPP, GSM-8K, ARC & M
 date: 2024-06-05 06:30:04
 categories: [generative-ai]
 tags: [LLM benchmarks, MMLU, HellaSwag, MBPP, GSM-8K, ARC Challenge, MT-Bench, Winogrande, evaluation]
-description: "A complete breakdown of core LLM evaluation benchmarks—including MMLU, HellaSwag, ARC Challenge, Winogrande, MBPP, GSM-8K, and MT-Bench—and what each score actually measures."
+description: "A complete breakdown of core LLM evaluation benchmarks, including MMLU, HellaSwag, ARC Challenge, Winogrande, MBPP, GSM-8K, and MT-Bench, and what each score actually measures."
 ---
 
 **TL;DR:** Reading LLM leaderboards requires knowing what each benchmark tests: **MMLU** measures broad knowledge, **HellaSwag** and **Winogrande** test commonsense reasoning, **ARC Challenge** tests science reasoning, **GSM-8K** tests grade-school math, **MBPP** tests Python coding, and **MT-Bench** evaluates multi-turn instruction following.

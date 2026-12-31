@@ -6,7 +6,7 @@ tags: [data science journey, learning ML, self-taught, career advice]
 description: "My personal approach to learning Data Science and Machine Learning algorithms with clear intuition and hands-on practice."
 ---
 
-**TL;DR:** How I built lasting intuition for **Data Science and Machine Learning** algorithms—combining statistical fundamentals, visual intuition, teaching others, and consistent hands-on coding.
+**TL;DR:** How I built lasting intuition for **Data Science and Machine Learning** algorithms, combining statistical fundamentals, visual intuition, teaching others, and consistent hands-on coding.
 
 ---
 

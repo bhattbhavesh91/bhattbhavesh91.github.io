@@ -6,7 +6,7 @@ tags: [Momentum, gradient descent, optimization, deep learning, Python]
 description: "Visualizing how Momentum accelerates gradient descent along consistent directions while dampening zig-zag oscillations in ravines."
 ---
 
-**TL;DR:** **Gradient Descent with Momentum** adds a fraction of the previous update vector to the current step—canceling high-frequency zig-zagging across narrow ravines while building speed along consistent descent directions.
+**TL;DR:** **Gradient Descent with Momentum** adds a fraction of the previous update vector to the current step, canceling high-frequency zig-zagging across narrow ravines while building speed along consistent descent directions.
 
 * **Reference Repo:** [utkarshchawla/GradientDescentVariants on GitHub](https://github.com/utkarshchawla/GradientDescentVariants){:target="_blank"}
 

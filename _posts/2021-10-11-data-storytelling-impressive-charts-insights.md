@@ -6,7 +6,7 @@ tags: [data storytelling, data visualization, analytics, communication, charts]
 description: "Practical tips for turning raw charts and data dumps into clear, insight-driven data stories for stakeholders."
 ---
 
-**TL;DR:** Good **data storytelling** turns raw tables and cluttered charts into a focused visual narrative—highlighting the key takeaway first so decision-makers grasp insights immediately.
+**TL;DR:** Good **data storytelling** turns raw tables and cluttered charts into a focused visual narrative, highlighting the key takeaway first so decision-makers grasp insights immediately.
 
 ---
 

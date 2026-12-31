@@ -6,7 +6,7 @@ tags: [SVM, Kernel Trick, RBF kernel, polynomial kernel, non-linear classificati
 description: "Understand how the Kernel Trick lets Support Vector Machines separate non-linear datasets by computing inner products in higher dimensions implicitly."
 ---
 
-**TL;DR:** When classes are not linearly separable in input space, the **SVM Kernel Trick** (`RBF`, `polynomial`, `sigmoid`) computes inner products in an implicit higher-dimensional feature space efficiently—drawing non-linear decision boundaries without explicitly materializing high-dimensional coordinates.
+**TL;DR:** When classes are not linearly separable in input space, the **SVM Kernel Trick** (`RBF`, `polynomial`, `sigmoid`) computes inner products in an implicit higher-dimensional feature space efficiently, drawing non-linear decision boundaries without explicitly materializing high-dimensional coordinates.
 
 * **Companion Repo:** [bhattbhavesh91/svm-kernel-trick on GitHub](https://github.com/bhattbhavesh91/svm-kernel-trick){:target="_blank"}
 

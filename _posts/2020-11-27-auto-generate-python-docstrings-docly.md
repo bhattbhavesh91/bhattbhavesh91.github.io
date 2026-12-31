@@ -6,7 +6,7 @@ tags: [Docly, docstrings, code documentation, AI developer tools, Python]
 description: "Automatically generate clean docstrings and inline comments for Python functions using Docly."
 ---
 
-**TL;DR:** **Docly** analyzes Python functions and automatically generates structured docstrings and explanatory comments—saving time on documenting data science and utility codebases.
+**TL;DR:** **Docly** analyzes Python functions and automatically generates structured docstrings and explanatory comments, saving time on documenting data science and utility codebases.
 
 * **Companion Repo:** [bhattbhavesh91/docly-demo on GitHub](https://github.com/bhattbhavesh91/docly-demo){:target="_blank"}
 

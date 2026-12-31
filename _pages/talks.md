@@ -1,7 +1,7 @@
 ---
 permalink: /talks/
 title: "Talks"
-description: "Selected conference talks, technical sessions, workshops, and community mentoring highlights by Bhavesh Bhatt—including Google I/O, DevFest, and Build for Digital India."
+description: "Selected conference talks, technical sessions, workshops, and community mentoring highlights by Bhavesh Bhatt, including Google I/O, DevFest, and Build for Digital India."
 ---
 
 ### Document Classification using Deep Learning
