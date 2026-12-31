@@ -58,10 +58,21 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
+  background-color: #181b20;
 
   body {
     background-color: #181b20;
     color: #e6edf3;
+  }
+
+  ::selection {
+    background: #2f5e8a;
+    color: #ffffff;
+  }
+
+  ::-moz-selection {
+    background: #2f5e8a;
+    color: #ffffff;
   }
 
   h1, h2, h3, h4, h5, h6,
