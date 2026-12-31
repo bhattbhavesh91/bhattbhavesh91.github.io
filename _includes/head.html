@@ -35,6 +35,19 @@
 </script>
 
 <meta name="google-site-verification" content="Y87EIyKVTZayGhROOi_cZzAGPhWafxgDCiJfbvnJ4ok" />  
+<meta name="color-scheme" content="light dark" />
+
+<script>
+  (function() {
+    try {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
 
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | absolute_url }}">

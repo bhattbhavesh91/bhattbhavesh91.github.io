@@ -1,0 +1,346 @@
+/* ==========================================================================
+   THEME TOGGLE BUTTON + DARK MODE (prefers-color-scheme + data-theme="dark")
+   ========================================================================== */
+
+.masthead__menu--with-toggle {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 0.75rem;
+
+  .greedy-nav {
+    -webkit-box-flex: 1;
+        -ms-flex: 1 1 auto;
+            flex: 1 1 auto;
+    min-width: 0;
+  }
+}
+
+.theme-toggle {
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 auto;
+          flex: 0 0 auto;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  margin: 0;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  background-color: $code-background-color;
+  color: $dark-gray;
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    color: $info-color;
+    border-color: $info-color;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $info-color;
+    outline-offset: 2px;
+  }
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  body {
+    background-color: #181b20;
+    color: #e6edf3;
+  }
+
+  h1, h2, h3, h4, h5, h6,
+  .page__title,
+  .archive__item-title,
+  .author__name {
+    color: #f3f6fa;
+  }
+
+  .archive__subtitle {
+    color: #c9d1d9;
+    border-bottom-color: #303642;
+  }
+
+  .page__lead,
+  .page__meta,
+  .archive__item-excerpt,
+  .author__bio,
+  .breadcrumbs,
+  .page__taxonomy strong {
+    color: #9aa5b4;
+  }
+
+  a {
+    color: #67c3e6;
+
+    &:visited {
+      color: #82b8d9;
+    }
+
+    &:hover {
+      color: #9adbf2;
+    }
+  }
+
+  hr {
+    border-top-color: #303642;
+  }
+
+  blockquote {
+    color: #b5bec9;
+    border-left-color: #67c3e6;
+  }
+
+  /* Masthead & Navigation */
+  .masthead {
+    background-color: #181b20;
+    border-bottom-color: #303642;
+  }
+
+  .greedy-nav {
+    background: #181b20;
+
+    a {
+      color: #d0d7de;
+
+      &:hover {
+        color: #ffffff;
+      }
+    }
+
+    .visible-links a:before {
+      background: #67c3e6;
+    }
+
+    > button {
+      background-color: #2a303c;
+      color: #e6edf3;
+    }
+
+    .hidden-links {
+      background: #21262e;
+      border-color: #303642;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+
+      &:before {
+        border-color: #303642 transparent;
+      }
+
+      &:after {
+        border-color: #21262e transparent;
+      }
+
+      li {
+        border-bottom-color: #303642;
+      }
+
+      a {
+        color: #d0d7de;
+
+        &:hover {
+          color: #ffffff;
+          background: #2d333f;
+        }
+      }
+    }
+  }
+
+  .theme-toggle {
+    background-color: #21262e;
+    border-color: #363d4a;
+    color: #f6c453;
+
+    &:hover {
+      border-color: #67c3e6;
+      color: #ffd875;
+    }
+  }
+
+  /* Sidebar & Author Profile */
+  .author__avatar img {
+    border-color: #303642;
+  }
+
+  .author__urls {
+    background: #21262e;
+    border-color: #303642;
+    color: #d0d7de;
+
+    @include breakpoint($large) {
+      background: transparent;
+      border-color: transparent;
+    }
+
+    a {
+      color: #d0d7de;
+
+      &:hover {
+        color: #67c3e6;
+      }
+    }
+
+    &:before {
+      border-color: #303642 transparent;
+    }
+
+    &:after {
+      border-color: #21262e transparent;
+    }
+  }
+
+  /* Content, Borders, Share & Related */
+  .page__inner-wrap,
+  .page__meta,
+  .page__share,
+  .page__related,
+  .page__comments,
+  .pagination {
+    border-color: #303642;
+  }
+
+  .page__taxonomy-item {
+    border-color: #363d4a;
+    background-color: #21262e;
+    color: #c9d1d9;
+
+    &:hover {
+      color: #ffffff;
+      background-color: #2d333f;
+      border-color: #67c3e6;
+    }
+  }
+
+  /* Pagination */
+  .pagination li a {
+    color: #c9d1d9;
+    border-color: #303642;
+    background-color: #1f242c;
+
+    &:hover {
+      color: #ffffff;
+      background-color: #2a303c;
+    }
+
+    &.current {
+      color: #181b20;
+      background-color: #67c3e6;
+      border-color: #67c3e6;
+    }
+  }
+
+  /* Tables */
+  table {
+    border-color: #303642;
+  }
+
+  thead {
+    background-color: #21262e;
+    border-bottom-color: #3b4252;
+  }
+
+  th, td {
+    border-color: #303642;
+  }
+
+  /* Buttons & Notices */
+  .btn,
+  .btn--inverse {
+    background-color: #262c36;
+    color: #e6edf3;
+    border-color: #3b4252;
+
+    &:hover {
+      background-color: #323946;
+      color: #ffffff;
+    }
+  }
+
+  .notice,
+  .notice--primary,
+  .notice--info,
+  .notice--warning,
+  .notice--success,
+  .notice--danger {
+    background-color: #21262e;
+    color: #d0d7de;
+    box-shadow: none;
+  }
+
+  /* Inline code & Code blocks */
+  p > code,
+  a > code,
+  li > code,
+  figcaption > code,
+  td > code {
+    background: #242933;
+    border-color: #363d4a;
+    color: #e6edf3;
+  }
+
+  div.highlighter-rouge,
+  figure.highlight {
+    background-color: #12151a;
+    border-color: #2d333f;
+    color: #d0d7de;
+    box-shadow: none;
+
+    &:before {
+      background-color: #21262e;
+      color: #9aa5b4;
+    }
+  }
+
+  .highlight {
+    color: #d0d7de;
+
+    .c, .cm, .c1 { color: #7f8c98; }
+    .err, .g, .l, .n, .p, .ge, .go, .gp, .gs, .gt, .ld, .na, .nl, .nn, .nx, .py, .sd, .sh, .w { color: #d0d7de; }
+    .k, .o, .cp, .cs, .gi, .kn, .kp, .ow { color: #a6e22e; }
+    .kd, .kr, .nc, .nd, .nf, .nt, .nv, .bp, .vc, .vg, .vi { color: #67c3e6; }
+    .kt, .gr, .sr { color: #ff7b72; }
+    .x, .gh, .gu, .kc, .no, .ni, .ne, .se { color: #ffa657; }
+    .m, .s, .gd, .mf, .mh, .mi, .mo, .sc, .s2, .si, .sx, .s1, .ss, .il { color: #79c0ff; }
+    .nb { color: #e2c08d; }
+    .sb { color: #9aa5b4; }
+  }
+
+  /* Forms & Mailchimp embed on /contact/ */
+  input,
+  textarea,
+  select {
+    background-color: #21262e;
+    color: #e6edf3;
+    border-color: #3b4252;
+  }
+
+  #mc_embed_signup {
+    background: #21262e !important;
+    color: #e6edf3 !important;
+  }
+
+  /* Footer */
+  .page__footer {
+    background-color: #13161b;
+    border-top-color: #2d333f;
+    color: #9aa5b4;
+
+    .fa {
+      color: #9aa5b4;
+    }
+  }
+}
