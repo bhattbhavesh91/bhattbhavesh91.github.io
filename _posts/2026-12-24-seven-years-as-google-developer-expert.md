@@ -1,6 +1,6 @@
 ---
 title: "Crossing 7 Years as a Google Developer Expert (GDE) in Machine Learning"
-date: 2026-12-24 12:15:00
+date: 2026-12-24 12:15:00 +0530
 categories: [community]
 tags: [Google Developer Expert, GDE, Machine Learning, Generative AI, community, milestone]
 description: "Reflecting on crossing 7 years in the Google Developer Experts (GDE) program in Machine Learning since joining on October 14, 2019—milestones, community talks, and the shift from TensorFlow 2 to Gemma, Gemini, and agentic AI."
