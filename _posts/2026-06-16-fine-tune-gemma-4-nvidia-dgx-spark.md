@@ -35,7 +35,7 @@ Converting plain English instructions into shell commands is a concrete way to t
 * [Click here](https://www.youtube.com/watch?v=cKbZLIA2t-4){:target="_blank"}
 * Click on the image below
 
-[![Fine-Tune Gemma 4 on NVIDIA DGX Spark | Complete Step-by-Step Guide](https://img.youtube.com/vi/cKbZLIA2t-4/0.jpg)](https://www.youtube.com/watch?v=cKbZLIA2t-4){:target="_blank"}
+[![Fine-Tune Gemma 4 on NVIDIA DGX Spark - Complete Step-by-Step Guide](https://img.youtube.com/vi/cKbZLIA2t-4/0.jpg)](https://www.youtube.com/watch?v=cKbZLIA2t-4){:target="_blank"}
 
 ### Want to know more about me?
 ## Follow Me
