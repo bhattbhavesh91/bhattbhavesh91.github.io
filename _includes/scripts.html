@@ -59,6 +59,188 @@
         mq.addListener(onOsChange);
       }
     }
+
+    // 1. Reading progress bar (on article pages)
+    var progressEl = document.getElementById('reading-progress');
+    var articleEl = document.querySelector('.layout--single .page .page__content');
+    if (progressEl && articleEl) {
+      var updateProgress = function() {
+        var rect = articleEl.getBoundingClientRect();
+        var top = window.pageYOffset + rect.top;
+        var total = Math.max(1, articleEl.offsetHeight - window.innerHeight * 0.65);
+        var pct = Math.min(100, Math.max(0, ((window.pageYOffset - top) / total) * 100));
+        progressEl.style.width = pct.toFixed(1) + '%';
+      };
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      window.addEventListener('resize', updateProgress, { passive: true });
+      updateProgress();
+    }
+
+    // 2. 1-click Copy button inside code blocks
+    var codeBlocks = document.querySelectorAll('div.highlighter-rouge, figure.highlight');
+    codeBlocks.forEach(function(block) {
+      var pre = block.querySelector('pre');
+      if (!pre) return;
+      var copyBtn = document.createElement('button');
+      copyBtn.type = 'button';
+      copyBtn.className = 'code-copy-btn';
+      copyBtn.textContent = 'Copy';
+      copyBtn.setAttribute('aria-label', 'Copy code to clipboard');
+      copyBtn.addEventListener('click', function() {
+        var codeEl = pre.querySelector('code') || pre;
+        var text = codeEl.innerText || codeEl.textContent || '';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function() {
+            copyBtn.textContent = 'Copied!';
+            copyBtn.classList.add('is-copied');
+            setTimeout(function() {
+              copyBtn.textContent = 'Copy';
+              copyBtn.classList.remove('is-copied');
+            }, 1500);
+          });
+        }
+      });
+      block.appendChild(copyBtn);
+    });
+
+    // 3. Auto Table of Contents for long blog posts (>= 3 headings)
+    if (articleEl && document.querySelector('.layout--single .page .page__meta')) {
+      var headings = articleEl.querySelectorAll('h2, h3');
+      var tocItems = [];
+      headings.forEach(function(h) {
+        var label = (h.textContent || '').trim();
+        if (!label || /follow me/i.test(label)) return;
+        if (!h.id) {
+          h.id = label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        }
+        tocItems.push({ id: h.id, text: label, level: h.tagName.toLowerCase() });
+      });
+      if (tocItems.length >= 3) {
+        var firstH2 = articleEl.querySelector('h2');
+        if (firstH2) {
+          var details = document.createElement('details');
+          details.className = 'glass-toc';
+          var summary = document.createElement('summary');
+          summary.textContent = 'On This Page (' + tocItems.length + ' sections)';
+          details.appendChild(summary);
+          var ul = document.createElement('ul');
+          tocItems.forEach(function(item) {
+            var li = document.createElement('li');
+            if (item.level === 'h3') li.className = 'glass-toc__sub';
+            var a = document.createElement('a');
+            a.href = '#' + item.id;
+            a.textContent = item.text;
+            li.appendChild(a);
+            ul.appendChild(li);
+          });
+          details.appendChild(ul);
+          firstH2.parentNode.insertBefore(details, firstH2);
+        }
+      }
+    }
+
+    // 4. Instant client-side search modal (/search.json)
+    var searchBtn = document.getElementById('search-toggle');
+    var modal = document.getElementById('search-modal');
+    var searchInput = document.getElementById('search-input');
+    var searchResults = document.getElementById('search-results');
+    var searchIndex = null;
+
+    function renderResults(query) {
+      if (!searchResults) return;
+      searchResults.innerHTML = '';
+      if (!searchIndex) {
+        var loading = document.createElement('p');
+        loading.className = 'search-modal__empty';
+        loading.textContent = 'Loading posts...';
+        searchResults.appendChild(loading);
+        return;
+      }
+      var q = (query || '').trim().toLowerCase();
+      var matches = q
+        ? searchIndex.filter(function(item) {
+            var hay = (item.title + ' ' + item.tags + ' ' + item.categories + ' ' + item.description).toLowerCase();
+            return hay.indexOf(q) !== -1;
+          }).slice(0, 12)
+        : searchIndex.slice(0, 8);
+
+      if (!matches.length) {
+        var empty = document.createElement('p');
+        empty.className = 'search-modal__empty';
+        empty.textContent = 'No matching tutorials found.';
+        searchResults.appendChild(empty);
+        return;
+      }
+
+      matches.forEach(function(item) {
+        var a = document.createElement('a');
+        a.className = 'search-modal__item';
+        a.href = item.url;
+        var titleEl = document.createElement('div');
+        titleEl.className = 'search-modal__title';
+        titleEl.textContent = item.title;
+        var metaEl = document.createElement('div');
+        metaEl.className = 'search-modal__meta';
+        metaEl.textContent = item.date + (item.categories ? ' · ' + item.categories : '');
+        a.appendChild(titleEl);
+        a.appendChild(metaEl);
+        searchResults.appendChild(a);
+      });
+    }
+
+    function openSearch() {
+      if (!modal) return;
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      if (searchInput) {
+        searchInput.focus();
+        searchInput.select();
+      }
+      if (!searchIndex) {
+        renderResults('');
+        fetch('{{ "/search.json" | relative_url }}')
+          .then(function(r) { return r.json(); })
+          .then(function(data) {
+            searchIndex = data;
+            renderResults(searchInput ? searchInput.value : '');
+          })
+          .catch(function() {
+            if (searchResults) {
+              searchResults.innerHTML = '';
+              var err = document.createElement('p');
+              err.className = 'search-modal__empty';
+              err.textContent = 'Unable to load search index right now.';
+              searchResults.appendChild(err);
+            }
+          });
+      } else {
+        renderResults(searchInput ? searchInput.value : '');
+      }
+    }
+
+    function closeSearch() {
+      if (!modal) return;
+      modal.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    if (searchBtn) searchBtn.addEventListener('click', openSearch);
+    if (searchInput) {
+      searchInput.addEventListener('input', function() {
+        renderResults(searchInput.value);
+      });
+    }
+    document.querySelectorAll('[data-close-search]').forEach(function(el) {
+      el.addEventListener('click', closeSearch);
+    });
+    document.addEventListener('keydown', function(e) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (modal && modal.hidden) openSearch(); else closeSearch();
+      } else if (e.key === 'Escape' && modal && !modal.hidden) {
+        closeSearch();
+      }
+    });
   })();
 </script>
 

@@ -11,9 +11,22 @@
   <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}">
 
     {% include browser-upgrade.html %}
+    <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
     {% include masthead.html %}
 
     {{ content }}
+
+    <div id="search-modal" class="search-modal" hidden role="dialog" aria-modal="true" aria-labelledby="search-input">
+      <div class="search-modal__backdrop" data-close-search></div>
+      <div class="search-modal__panel">
+        <div class="search-modal__header">
+          <i class="fa fa-search" aria-hidden="true"></i>
+          <input id="search-input" type="search" placeholder="Search 330+ AI, LLM, Python & ML tutorials..." autocomplete="off" />
+          <button type="button" class="search-modal__close" data-close-search aria-label="Close search">Esc</button>
+        </div>
+        <div id="search-results" class="search-modal__results"></div>
+      </div>
+    </div>
 
     <div class="page__footer">
       <footer>
